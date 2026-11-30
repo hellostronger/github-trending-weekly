@@ -158,5 +158,10 @@
     "title": "开源个人AI代理",
     "desc": "在本地运行、可控浏览器自动执行网页任务的个人代理",
     "useCase": "适合需自动处理发票、取消订阅等网页琐事的个人用户"
+  },
+  "obsidianmd/obsidian-skills": {
+    "title": "Obsidian 智能体工具包",
+    "desc": "教 AI 智能体读写操作 Obsidian 笔记库",
+    "useCase": "适合开发需读写本地 Markdown 知识库的 AI Agent 开发者"
   }
 }

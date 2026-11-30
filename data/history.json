@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-30",
+    "since": "weekly",
+    "top1": "mvanhorn/last30days-skill",
+    "top1Title": "多源AI调研",
+    "top1Stars": 77835
+  },
+  {
+    "date": "2026-11-30",
+    "since": "daily",
+    "top1": "elementalsouls/Claude-BugHunter",
+    "top1Title": "Claude漏洞挖掘技能包",
+    "top1Stars": 29278
+  },
+  {
     "date": "2026-11-29",
     "since": "weekly",
     "top1": "mvanhorn/last30days-skill",
