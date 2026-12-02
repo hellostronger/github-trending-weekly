@@ -83,6 +83,12 @@
       "since": "weekly",
       "stars": 34283,
       "gained": 1655
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 34475,
+      "gained": 1529
     }
   ],
   "sherlock-project/sherlock": [
@@ -338,6 +344,12 @@
       "since": "weekly",
       "stars": 12202,
       "gained": 1547
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 12407,
+      "gained": 1487
     }
   ],
   "dream-num/univer": [
@@ -486,6 +498,12 @@
       "since": "weekly",
       "stars": 16029,
       "gained": 1258
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 16206,
+      "gained": 1222
     }
   ],
   "ChromeDevTools/chrome-devtools-mcp": [
@@ -598,6 +616,12 @@
       "since": "weekly",
       "stars": 9343,
       "gained": 1300
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 9505,
+      "gained": 1116
     }
   ],
   "alibaba/open-code-review": [
@@ -684,6 +708,12 @@
       "since": "weekly",
       "stars": 57673,
       "gained": 1889
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 57897,
+      "gained": 1761
     }
   ],
   "Tencent/LoopForge": [
@@ -822,6 +852,12 @@
       "since": "weekly",
       "stars": 15194,
       "gained": 2555
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 15682,
+      "gained": 2622
     }
   ],
   "ggml-org/ggml": [
@@ -916,6 +952,12 @@
       "since": "daily",
       "stars": 31381,
       "gained": 1590
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 33113,
+      "gained": 1593
     }
   ],
   "kajisho5/ffmpeg-skill": [
@@ -990,6 +1032,12 @@
       "since": "weekly",
       "stars": 13317,
       "gained": 2904
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 13709,
+      "gained": 2804
     }
   ],
   "obra/superpowers": [
@@ -1064,6 +1112,12 @@
       "since": "daily",
       "stars": 331549,
       "gained": 1020
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 331404,
+      "gained": 975
     }
   ],
   "mvanhorn/last30days-skill": [
@@ -1210,6 +1264,18 @@
       "since": "daily",
       "stars": 78791,
       "gained": 754
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 79553,
+      "gained": 4939
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 79553,
+      "gained": 691
     }
   ],
   "HKUDS/CLI-Anything": [
@@ -1284,6 +1350,12 @@
       "since": "daily",
       "stars": 69313,
       "gained": 617
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 69944,
+      "gained": 578
     }
   ],
   "firecrawl/firecrawl": [
@@ -1358,6 +1430,12 @@
       "since": "daily",
       "stars": 214325,
       "gained": 814
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 215374,
+      "gained": 842
     }
   ],
   "mjmirza/app-store-compliance": [
@@ -1506,6 +1584,12 @@
       "since": "daily",
       "stars": 22591,
       "gained": 826
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 23495,
+      "gained": 771
     }
   ],
   "cursor/plugins": [
@@ -1582,6 +1666,12 @@
       "since": "daily",
       "stars": 77021,
       "gained": 893
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 77865,
+      "gained": 807
     }
   ],
   "zhouxiaoka/autoclip": [
@@ -1650,6 +1740,12 @@
       "since": "daily",
       "stars": 20083,
       "gained": 796
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 20954,
+      "gained": 793
     }
   ],
   "jingyaogong/minimind": [
@@ -1694,6 +1790,12 @@
       "since": "daily",
       "stars": 74209,
       "gained": 696
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 74790,
+      "gained": 557
     }
   ],
   "toeverything/AFFiNE": [
@@ -1726,6 +1828,12 @@
       "since": "daily",
       "stars": 80587,
       "gained": 458
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 81735,
+      "gained": 466
     }
   ],
   "n8n-io/nod": [
@@ -1752,6 +1860,12 @@
       "since": "weekly",
       "stars": 5912,
       "gained": 2264
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 6251,
+      "gained": 2504
     }
   ],
   "obsidianmd/obsidian-skills": [
@@ -1766,6 +1880,12 @@
       "since": "weekly",
       "stars": 55550,
       "gained": 1722
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 55850,
+      "gained": 1935
     }
   ]
 }
