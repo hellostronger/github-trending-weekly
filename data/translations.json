@@ -163,5 +163,15 @@
     "title": "Obsidian 智能体工具包",
     "desc": "教 AI 智能体读写操作 Obsidian 笔记库",
     "useCase": "适合开发需读写本地 Markdown 知识库的 AI Agent 开发者"
+  },
+  "nginx/nginx": {
+    "title": "高性能Web服务器",
+    "desc": "轻量级高性能HTTP服务器与反向代理",
+    "useCase": "适合需要高并发静态资源分发和反向代理的运维团队"
+  },
+  "openvinotoolkit/openvino": {
+    "title": "AI推理优化工具包",
+    "desc": "英特尔开源AI模型优化与部署工具包",
+    "useCase": "适合在边缘设备上部署并加速深度学习模型的开发者"
   }
 }

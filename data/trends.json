@@ -87,8 +87,8 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 34475,
-      "gained": 1529
+      "stars": 34561,
+      "gained": 1429
     }
   ],
   "sherlock-project/sherlock": [
@@ -348,8 +348,8 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 12407,
-      "gained": 1487
+      "stars": 12461,
+      "gained": 1420
     }
   ],
   "dream-num/univer": [
@@ -502,8 +502,8 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 16206,
-      "gained": 1222
+      "stars": 16264,
+      "gained": 1177
     }
   ],
   "ChromeDevTools/chrome-devtools-mcp": [
@@ -536,6 +536,12 @@
       "since": "weekly",
       "stars": 58741,
       "gained": 2795
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 60274,
+      "gained": 922
     }
   ],
   "tradermonty/claude-trading-skills": [
@@ -620,8 +626,8 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 9505,
-      "gained": 1116
+      "stars": 9571,
+      "gained": 1076
     }
   ],
   "alibaba/open-code-review": [
@@ -712,8 +718,8 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 57897,
-      "gained": 1761
+      "stars": 57968,
+      "gained": 1678
     }
   ],
   "Tencent/LoopForge": [
@@ -778,6 +784,12 @@
       "since": "weekly",
       "stars": 21660,
       "gained": 1753
+    },
+    {
+      "date": "2026-12-03",
+      "since": "weekly",
+      "stars": 22524,
+      "gained": 808
     }
   ],
   "google-labs-code/stitch-skills": [
@@ -856,8 +868,8 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 15682,
-      "gained": 2622
+      "stars": 15887,
+      "gained": 2668
     }
   ],
   "ggml-org/ggml": [
@@ -956,8 +968,8 @@
     {
       "date": "2026-12-03",
       "since": "daily",
-      "stars": 33113,
-      "gained": 1593
+      "stars": 33615,
+      "gained": 1595
     }
   ],
   "kajisho5/ffmpeg-skill": [
@@ -1116,8 +1128,8 @@
     {
       "date": "2026-12-03",
       "since": "daily",
-      "stars": 331404,
-      "gained": 975
+      "stars": 331742,
+      "gained": 973
     }
   ],
   "mvanhorn/last30days-skill": [
@@ -1268,14 +1280,14 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 79553,
-      "gained": 4939
+      "stars": 79829,
+      "gained": 4684
     },
     {
       "date": "2026-12-03",
       "since": "daily",
-      "stars": 79553,
-      "gained": 691
+      "stars": 79829,
+      "gained": 693
     }
   ],
   "HKUDS/CLI-Anything": [
@@ -1354,8 +1366,8 @@
     {
       "date": "2026-12-03",
       "since": "daily",
-      "stars": 69944,
-      "gained": 578
+      "stars": 70192,
+      "gained": 577
     }
   ],
   "firecrawl/firecrawl": [
@@ -1434,8 +1446,8 @@
     {
       "date": "2026-12-03",
       "since": "daily",
-      "stars": 215374,
-      "gained": 842
+      "stars": 215741,
+      "gained": 839
     }
   ],
   "mjmirza/app-store-compliance": [
@@ -1598,6 +1610,12 @@
       "since": "daily",
       "stars": 17670,
       "gained": 384
+    },
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 21214,
+      "gained": 232
     }
   ],
   "cathrynlavery/diagram-design": [
@@ -1670,8 +1688,8 @@
     {
       "date": "2026-12-03",
       "since": "daily",
-      "stars": 77865,
-      "gained": 807
+      "stars": 78163,
+      "gained": 809
     }
   ],
   "zhouxiaoka/autoclip": [
@@ -1794,7 +1812,7 @@
     {
       "date": "2026-12-03",
       "since": "daily",
-      "stars": 74790,
+      "stars": 75049,
       "gained": 557
     }
   ],
@@ -1864,8 +1882,8 @@
     {
       "date": "2026-12-03",
       "since": "weekly",
-      "stars": 6251,
-      "gained": 2504
+      "stars": 6362,
+      "gained": 2709
     }
   ],
   "obsidianmd/obsidian-skills": [
@@ -1886,6 +1904,22 @@
       "since": "weekly",
       "stars": 55850,
       "gained": 1935
+    }
+  ],
+  "nginx/nginx": [
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 34285,
+      "gained": 132
+    }
+  ],
+  "openvinotoolkit/openvino": [
+    {
+      "date": "2026-12-03",
+      "since": "daily",
+      "stars": 13654,
+      "gained": 157
     }
   ]
 }
