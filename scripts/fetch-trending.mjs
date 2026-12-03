@@ -16,6 +16,8 @@
  *   GITHUB_TOKEN   提升 API 限流（60 次/小时 -> 5000 次/小时）
  *   CHARTS         要抓的榜单，逗号分隔，默认 weekly,daily
  *   TOP_N          取前几名，默认 10
+ *   ORDER          榜单排序口径，默认 official = 跟随 GitHub Trending 页面上的官方顺序；
+ *                  stars = 按本周新增 Star 降序（GitHub 官方并非按 Star 排序，两者结果不同）
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,6 +27,11 @@ const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DATA_DIR = path.join(ROOT, 'data');
 const ARCHIVE_DIR = path.join(DATA_DIR, 'archive');
 const TOP_N = Number(process.env.TOP_N || 10);
+// 排序口径：official = 跟随 GitHub Trending 页面的官方顺序（和 github.com/trending 一致）；
+// stars = 按本周新增 Star 降序（GitHub 官方用的是内部 trending 分，不是 Star 数，所以两者排序不同）
+const ORDER = ['official', 'stars'].includes(String(process.env.ORDER || '').toLowerCase())
+  ? String(process.env.ORDER).toLowerCase()
+  : 'official';
 const CHARTS = (process.env.CHARTS || 'weekly,daily')
   .split(',')
   .map((s) => s.trim().toLowerCase())
@@ -117,7 +124,8 @@ function parseTrending(html, sinceWord) {
     const repo = links[0];
     const weekly = block.match(re);
     if (!repo || !weekly) continue;
-    repos.push({ repo, weeklyStars: Number(weekly[1].replace(/,/g, '')) });
+    // pageRank = 该仓库在 GitHub Trending 页面上的原始位置（官方顺序）
+    repos.push({ repo, weeklyStars: Number(weekly[1].replace(/,/g, '')), pageRank: repos.length + 1 });
   }
   // 去重并保持页面顺序
   const seen = new Set();
@@ -310,7 +318,7 @@ async function buildChart(since, nowIso, beijingDate) {
   console.log(`[${since}] 解析到 ${candidates.length} 个候选仓库，逐个调用 API 补充信息...`);
 
   const repos = [];
-  for (const { repo, weeklyStars } of candidates) {
+  for (const { repo, weeklyStars, pageRank } of candidates) {
     try {
       const info = await ghApi(`/repos/${repo}`);
       if (info.fork) continue;
@@ -319,6 +327,7 @@ async function buildChart(since, nowIso, beijingDate) {
         owner: info.owner.login,
         ownerType: info.owner.type,
         weeklyStars,
+        pageRank,
         stars: info.stargazers_count,
         description: info.description || '',
         language: info.language || '',
@@ -329,7 +338,8 @@ async function buildChart(since, nowIso, beijingDate) {
     }
   }
 
-  repos.sort((a, b) => b.weeklyStars - a.weeklyStars);
+  // 默认保持 GitHub Trending 页面上的官方顺序；ORDER=stars 时才按本周新增 Star 降序
+  if (ORDER === 'stars') repos.sort((a, b) => b.weeklyStars - a.weeklyStars);
   const topRaw = repos.slice(0, TOP_N);
 
   // 中文名/中文描述：titles.json 手工映射优先，其次 LLM 自动翻译（缓存），否则回退英文名
@@ -339,6 +349,7 @@ async function buildChart(since, nowIso, beijingDate) {
     const c = companyOf(r.ownerType, r.owner);
     return {
       rank: i + 1,
+      pageRank: r.pageRank ?? i + 1, // GitHub Trending 页面上的官方名次
       repo: r.repo,
       title: TITLES[r.repo] || r.title || r.repo.split('/')[1],
       company: c.zh,
@@ -354,7 +365,7 @@ async function buildChart(since, nowIso, beijingDate) {
   });
   if (top.length === 0) throw new Error(`[${since}] 没有可用数据`);
 
-  return { generatedAt: nowIso, generatedAtLocal: beijingDate, since, topN: TOP_N, repos: top };
+  return { generatedAt: nowIso, generatedAtLocal: beijingDate, since, topN: TOP_N, order: ORDER, repos: top };
 }
 
 async function main() {

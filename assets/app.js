@@ -27,11 +27,12 @@ const I18N = {
         : '本周全球最受关注的开源项目 · GitHub Trending 周榜',
     subtitle: (since, label) =>
       `GITHUB TRENDING ${since === 'daily' ? '日榜' : since === 'monthly' ? '月榜' : '周榜'} · ${label}`,
-    intro: '自动监控 GitHub Trending 周榜：每天定时抓取全球最受关注的开源项目，记录 Star 增长并永久存档，可回看往期榜单、查看增长趋势。',
+    intro: '自动监控 GitHub Trending 周榜：每天定时抓取全球最受关注的开源项目，榜单顺序与 GitHub Trending 官方页面一致，并记录 Star 增长永久存档，可回看往期榜单、查看增长趋势。',
     chipDays: (d) => `📅 已运行 ${d} 天`,
     chipRepos: (n) => `📦 累计追踪 ${n} 个仓库`,
     chipSource: '⭐ 数据源 GitHub Trending',
     chipAuto: '🕙 每天 10:00 更新',
+    stale: (h) => `⚠️ 数据已 ${h} 小时未更新：定时任务可能失败或 GitHub 延迟调度，请以 github.com/trending 为准`,
     hRank: '排名', hProject: '项目', hCompany: '所属公司', hTrend: '趋势',
     hWeekly: (since) => (since === 'daily' ? '今日新增关注' : '本周新增关注'),
     hTotal: '累计关注',
@@ -66,11 +67,12 @@ const I18N = {
         ? 'Top Trending Open Source Projects Today · GitHub Trending'
         : 'Top Trending Open Source Projects · GitHub Trending Weekly',
     subtitle: (since, label) => `GITHUB TRENDING ${String(since).toUpperCase()} · ${label}`,
-    intro: 'An automated GitHub Trending monitor: fetches the most-starred open source projects worldwide every day, records their star growth and archives everything permanently — browse past rankings and growth trends.',
+    intro: 'An automated GitHub Trending monitor: fetches the most-starred open source projects worldwide every day in the same order as the official GitHub Trending page, records their star growth and archives everything permanently — browse past rankings and growth trends.',
     chipDays: (d) => `📅 Running for ${d} day${d > 1 ? 's' : ''}`,
     chipRepos: (n) => `📦 Tracking ${n} repos`,
     chipSource: '⭐ Source: GitHub Trending',
     chipAuto: '🕙 Updates daily 10:00 AM (UTC+8)',
+    stale: (h) => `⚠️ Data is ${h} hours old — the scheduled job may have failed or GitHub delayed it; check github.com/trending for the live list`,
     hRank: 'Rank', hProject: 'Project', hCompany: 'Company', hTrend: 'Trend',
     hWeekly: (since) => (since === 'daily' ? "Today's Stars" : 'Weekly Stars'),
     hTotal: 'Total Stars',
@@ -182,7 +184,7 @@ const displayTitle = (r) => (LANG === 'zh' ? r.title || shortName(r.repo) : shor
 const displayDesc = (r) => (LANG === 'zh' ? r.descriptionZh || r.description : r.description);
 const displayCompany = (r) => (LANG === 'en' && r.companyEn ? r.companyEn : r.company || '');
 
-function renderRanking(data) {
+function renderRanking(data, opts = {}) {
   $ranking.replaceChildren();
   const repos = data.repos || [];
   if (repos.length === 0) {
@@ -245,6 +247,23 @@ function renderRanking(data) {
 
   const when = new Date(data.generatedAt);
   $updatedAt.textContent = T.footSource(isNaN(when) ? dateLabel : when.toLocaleString(LANG === 'zh' ? 'zh-CN' : 'en-US'));
+
+  // 数据过期提醒：定时任务失败或 GitHub 延迟调度时明确提示，避免把旧榜单误当成最新
+  // （回看往期榜单时不提示——那是历史数据，本来就是旧的）
+  const $stale = document.getElementById('stale-notice');
+  if ($stale) {
+    if (opts.archive) {
+      $stale.hidden = true;
+      return;
+    }
+    const ageHours = isNaN(when) ? 0 : Math.floor((Date.now() - when.getTime()) / 3600000);
+    if (ageHours >= 24) {
+      $stale.textContent = T.stale(ageHours);
+      $stale.hidden = false;
+    } else {
+      $stale.hidden = true;
+    }
+  }
 }
 
 async function loadJson(url) {
@@ -420,7 +439,7 @@ async function showArchive(date, since) {
   $ranking.replaceChildren(el('div', 'loading', T.archiveLoading(date)));
   try {
     const data = await loadJson(archiveUrl(date, since || CURRENT_SINCE));
-    renderRanking(data);
+    renderRanking(data, { archive: true });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   } catch (err) {
     $ranking.replaceChildren(el('div', 'empty', T.archiveFail(err.message)));

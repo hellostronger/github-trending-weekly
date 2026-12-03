@@ -282,6 +282,18 @@ body {
   font-size: 14px;
 }
 
+/* 数据过期提醒（定时任务失败 / GitHub 延迟调度时显示） */
+.stale-notice {
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  border: 1px solid rgba(247, 195, 76, 0.35);
+  border-radius: 12px;
+  background: rgba(247, 195, 76, 0.08);
+  color: var(--gold);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 /* 趋势追踪 */
 .trends { margin-top: 52px; }
 .trends h2 {

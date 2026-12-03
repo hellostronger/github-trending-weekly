@@ -62,14 +62,29 @@ jobs:
         with:
           path: '.'
 
+      # 产物上传后，GitHub 的 artifact 元数据可能还没同步好，deploy-pages 偶尔会报
+      # "No artifacts named 'github-pages' were found"。等一会儿再发可大幅降低该概率。
+      - name: 等待产物可见
+        run: sleep 15
+
       - name: 发布
         id: deployment
+        # Pages 发布偶发失败不再让整个 run 判红：先重试一次，再由 Cloudflare 备线兜底
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: 发布重试
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
+        continue-on-error: true
         uses: actions/deploy-pages@v4
 
       - name: 部署到 Cloudflare Pages（国内可达备线）
         # 配置了 CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID 两个 secret 后自动启用
         # 注意：secrets 上下文不能用在 if: 里，是否启用改在 shell 中判断
         if: ${{ !cancelled() }}
+        id: deploy_cf
+        continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -80,3 +95,26 @@ jobs:
           fi
           npx --yes wrangler@3.90.0 pages project create hellostronger-trending --production-branch=main 2>/dev/null || echo "Pages 项目已存在"
           npx --yes wrangler@3.90.0 pages deploy . --project-name=hellostronger-trending --branch=main --commit-dirty=true
+
+      - name: 发布结果检查
+        # 只有 Pages 与 Cloudflare 两个渠道都失败才判失败，避免每天收到构建失败邮件；
+        # 单边失败只记 warning（页面由另一条线正常发布）
+        if: always()
+        env:
+          PAGES_OUTCOME: ${{ steps.deployment.outcome }}
+          PAGES_RETRY_OUTCOME: ${{ steps.deployment_retry.outcome }}
+          CF_OUTCOME: ${{ steps.deploy_cf.outcome }}
+        run: |
+          pages_ok=0
+          if [ "$PAGES_OUTCOME" = "success" ] || [ "$PAGES_RETRY_OUTCOME" = "success" ]; then
+            pages_ok=1
+          fi
+          if [ "$pages_ok" -eq 0 ] && [ "$CF_OUTCOME" = "failure" ]; then
+            echo "::error::GitHub Pages 与 Cloudflare Pages 均发布失败"
+            exit 1
+          fi
+          if [ "$pages_ok" -eq 0 ]; then
+            echo "::warning::GitHub Pages 发布失败，已由 Cloudflare Pages 兜底发布"
+          else
+            echo "GitHub Pages 发布成功"
+          fi
