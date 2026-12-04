@@ -38,23 +38,44 @@ const CHARTS = (process.env.CHARTS || 'weekly,daily')
   .filter((s) => ['daily', 'weekly', 'monthly'].includes(s));
 if (CHARTS.length === 0) CHARTS.push('weekly');
 
-/** org(小写) -> 中英文展示名；没匹配上的 Organization 显示 login，个人账号显示「个人开发者/Individual」 */
+/** org(小写) -> 中英文展示名；没匹配上的 Organization 显示 login，个人账号显示「个人开发者/Individual」
+ *  注意：键必须全小写（companyOf 用 login.toLowerCase() 查表，写成大写永远匹配不上） */
 const COMPANY_MAP = {
-  meta: { zh: 'Meta', en: 'Meta' },
+  // 谷歌系：多个 org 归并到同一家公司
   google: { zh: '谷歌', en: 'Google' },
+  'google-labs-code': { zh: '谷歌', en: 'Google' },
+  googlechrome: { zh: '谷歌', en: 'Google' },
+  chromedevtools: { zh: '谷歌', en: 'Google' },
   'google-deepmind': { zh: '谷歌 DeepMind', en: 'Google DeepMind' },
   'google-gemini': { zh: '谷歌', en: 'Google' },
+  // 硅谷大厂
+  meta: { zh: 'Meta', en: 'Meta' },
+  microsoft: { zh: '微软', en: 'Microsoft' },
+  openai: { zh: 'OpenAI', en: 'OpenAI' },
   anthropics: { zh: 'Anthropic', en: 'Anthropic' },
   anthropic: { zh: 'Anthropic', en: 'Anthropic' },
+  'xai-org': { zh: 'xAI', en: 'xAI' },
   vercel: { zh: 'Vercel', en: 'Vercel' },
   'vercel-labs': { zh: 'Vercel', en: 'Vercel' },
-  openai: { zh: 'OpenAI', en: 'OpenAI' },
-  microsoft: { zh: '微软', en: 'Microsoft' },
   huggingface: { zh: 'Hugging Face', en: 'Hugging Face' },
-  'xai-org': { zh: 'xAI', en: 'xAI' },
+  cursor: { zh: 'Cursor', en: 'Cursor' },
+  firecrawl: { zh: 'Firecrawl', en: 'Firecrawl' },
+  'n8n-io': { zh: 'n8n', en: 'n8n' },
+  nginx: { zh: 'NGINX', en: 'NGINX' },
+  // 国内大厂
+  alibaba: { zh: '阿里巴巴', en: 'Alibaba' },
+  qwenlm: { zh: '阿里通义', en: 'Alibaba Qwen' },
+  tencent: { zh: '腾讯', en: 'Tencent' },
+  bytedance: { zh: '字节跳动', en: 'ByteDance' },
+  baidu: { zh: '百度', en: 'Baidu' },
+  huawei: { zh: '华为', en: 'Huawei' },
+  // AI / 开源生态
   'deepseek-ai': { zh: 'DeepSeek', en: 'DeepSeek' },
   'sherlock-project': { zh: 'Sherlock Project', en: 'Sherlock Project' },
-  QwenLM: { zh: '阿里通义', en: 'Alibaba Qwen' },
+  'ag-ui-protocol': { zh: 'AG-UI', en: 'AG-UI' },
+  hkuds: { zh: '港大数据智能实验室', en: 'HKU Data Intelligence Lab' },
+  openvinetoolkit: { zh: '英特尔', en: 'Intel' },
+  obsidianmd: { zh: 'Obsidian', en: 'Obsidian' },
 };
 
 /** 仓库中文名人工映射表：data/titles.json，没有的仓库回退到仓库名 */

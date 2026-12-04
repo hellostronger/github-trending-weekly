@@ -88,7 +88,7 @@ npx serve .
 | 想改什么 | 改哪里 |
 | --- | --- |
 | 仓库中文名 | `data/titles.json`（键为 `owner/repo`；没有的仓库回退显示仓库名） |
-| 所属公司映射 | `scripts/fetch-trending.mjs` 里的 `COMPANY_MAP`（未匹配的 Organization 显示 org 名，个人账号显示「个人开发者」） |
+| 所属公司映射 | `scripts/fetch-trending.mjs` 里的 `COMPANY_MAP`（键必须小写；多个 org 可归并到同一家公司，如 google-labs-code / GoogleChrome / ChromeDevTools → 谷歌；未匹配的 Organization 显示 org 名，个人账号显示「个人开发者」） |
 | 榜单范围 | 环境变量 `CHARTS`（默认 `weekly,daily`，可只留一个或加 `monthly`） |
 | 榜单长度 | 环境变量 `TOP_N`（默认 10） |
 | 榜单排序口径 | 环境变量 `ORDER`（默认 `official`；改为 `stars` 即按本周新增 Star 降序） |
@@ -104,6 +104,8 @@ GitHub Trending 页面上的顺序 **不是按新增 Star 排序的**，而是 G
 本项目默认 `ORDER=official`：**完全跟随 github.com/trending 页面上的官方顺序**，
 所以和别人在 GitHub 上看到的榜单一致，条目里额外记录 `pageRank`（官方名次）。
 需要按 Star 数量自己排序时，把工作流里的 `ORDER` 设为 `stars` 即可。
+
+页面表头下方也有一行说明这一口径，避免把「名次」误解成按 Star 数量排序。
 
 > 注意：GitHub 的「本周新增 Star」是滚动 7 天窗口，每天都会有老数据滚出、
 > 新数据滚入，所以同一仓库的数字会随时间上下浮动，不同时间抓到的榜单也可能不同。

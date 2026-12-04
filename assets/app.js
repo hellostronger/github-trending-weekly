@@ -33,6 +33,7 @@ const I18N = {
     chipSource: '⭐ 数据源 GitHub Trending',
     chipAuto: '🕙 每天 10:00 更新',
     stale: (h) => `⚠️ 数据已 ${h} 小时未更新：定时任务可能失败或 GitHub 延迟调度，请以 github.com/trending 为准`,
+    orderNote: '名次 = GitHub Trending 官方页面顺序（GitHub 按内部 trending 分排序，并非按新增 Star 排序）',
     hRank: '排名', hProject: '项目', hCompany: '所属公司', hTrend: '趋势',
     hWeekly: (since) => (since === 'daily' ? '今日新增关注' : '本周新增关注'),
     hTotal: '累计关注',
@@ -73,6 +74,7 @@ const I18N = {
     chipSource: '⭐ Source: GitHub Trending',
     chipAuto: '🕙 Updates daily 10:00 AM (UTC+8)',
     stale: (h) => `⚠️ Data is ${h} hours old — the scheduled job may have failed or GitHub delayed it; check github.com/trending for the live list`,
+    orderNote: 'Rank = the official GitHub Trending page order (GitHub ranks by its internal trending score, not by stars added)',
     hRank: 'Rank', hProject: 'Project', hCompany: 'Company', hTrend: 'Trend',
     hWeekly: (since) => (since === 'daily' ? "Today's Stars" : 'Weekly Stars'),
     hTotal: 'Total Stars',
@@ -196,6 +198,8 @@ function renderRanking(data, opts = {}) {
   const dateLabel = data.generatedAtLocal || (data.generatedAt ? data.generatedAt.slice(0, 10) : '');
   $subtitle.textContent = T.subtitle(data.since, dateLabel);
   document.getElementById('table-head').children[4].textContent = T.hWeekly(data.since || CURRENT_SINCE);
+  const $orderNote = document.getElementById('order-note');
+  if ($orderNote) $orderNote.textContent = T.orderNote;
   const $h1 = document.querySelector('.hero h1');
   const tp = T.title(data.since || CURRENT_SINCE);
   $h1.replaceChildren(
