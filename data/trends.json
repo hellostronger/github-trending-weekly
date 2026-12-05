@@ -918,6 +918,12 @@
       "since": "weekly",
       "stars": 16276,
       "gained": 2852
+    },
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 16491,
+      "gained": 2963
     }
   ],
   "ggml-org/ggml": [
@@ -1024,6 +1030,12 @@
       "since": "daily",
       "stars": 34791,
       "gained": 1422
+    },
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 35323,
+      "gained": 9864
     }
   ],
   "kajisho5/ffmpeg-skill": [
@@ -1190,6 +1202,12 @@
       "since": "daily",
       "stars": 332455,
       "gained": 904
+    },
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 332863,
+      "gained": 6175
     }
   ],
   "mvanhorn/last30days-skill": [
@@ -1360,6 +1378,12 @@
       "since": "daily",
       "stars": 80405,
       "gained": 689
+    },
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 80706,
+      "gained": 4550
     }
   ],
   "HKUDS/CLI-Anything": [
@@ -1446,6 +1470,12 @@
       "since": "daily",
       "stars": 70726,
       "gained": 585
+    },
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 71005,
+      "gained": 4236
     }
   ],
   "firecrawl/firecrawl": [
@@ -1786,6 +1816,12 @@
       "since": "daily",
       "stars": 78806,
       "gained": 759
+    },
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 79203,
+      "gained": 4880
     }
   ],
   "zhouxiaoka/autoclip": [
@@ -1860,6 +1896,12 @@
       "since": "daily",
       "stars": 20954,
       "gained": 793
+    },
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 22103,
+      "gained": 4676
     }
   ],
   "jingyaogong/minimind": [
@@ -2040,6 +2082,30 @@
       "since": "daily",
       "stars": 13786,
       "gained": 126
+    }
+  ],
+  "anthropics/formal-math": [
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 1923,
+      "gained": 761
+    }
+  ],
+  "p-e-w/heretic": [
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 45505,
+      "gained": 2050
+    }
+  ],
+  "VoltAgent/awesome-design-md": [
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 133506,
+      "gained": 3289
     }
   ]
 }

@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-05",
+    "since": "weekly",
+    "top1": "anthropics/formal-math",
+    "top1Title": "形式化数学库",
+    "top1Stars": 1923
+  },
+  {
     "date": "2026-12-04",
     "since": "weekly",
     "top1": "backnotprop/plannotator",

@@ -173,5 +173,20 @@
     "title": "AI推理优化工具包",
     "desc": "英特尔开源AI模型优化与部署工具包",
     "useCase": "适合在边缘设备上部署并加速深度学习模型的开发者"
+  },
+  "anthropics/formal-math": {
+    "title": "形式化数学库",
+    "desc": "Anthropic 开源形式化数学数据集与工具",
+    "useCase": "适合研究自动定理证明、数学推理的团队"
+  },
+  "p-e-w/heretic": {
+    "title": "免训练模型修改工具",
+    "desc": "无需训练即可移除审查、抑制废话、降低奉承等模型行为",
+    "useCase": "适合需快速调整开源大模型输出风格的开发者"
+  },
+  "VoltAgent/awesome-design-md": {
+    "title": "热门设计系统规范集",
+    "desc": "收集主流品牌设计系统 DESIGN.md，供编码智能体生成匹配 UI。",
+    "useCase": "适合前端开发者利用 AI 编程助手快速复刻知名设计风格界面。"
   }
 }
