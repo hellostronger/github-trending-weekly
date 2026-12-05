@@ -570,7 +570,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 60627,
+      "stars": 60751,
       "gained": 158
     }
   ],
@@ -928,7 +928,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 16492,
+      "stars": 16588,
       "gained": 2963
     }
   ],
@@ -1212,7 +1212,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 332863,
+      "stars": 333027,
       "gained": 6175
     }
   ],
@@ -1388,7 +1388,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 80708,
+      "stars": 80838,
       "gained": 4550
     }
   ],
@@ -1480,7 +1480,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 71007,
+      "stars": 71118,
       "gained": 4236
     }
   ],
@@ -1746,7 +1746,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 21668,
+      "stars": 21758,
       "gained": 279
     }
   ],
@@ -1832,7 +1832,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 79204,
+      "stars": 79337,
       "gained": 4880
     }
   ],
@@ -1912,7 +1912,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 22104,
+      "stars": 22211,
       "gained": 4676
     }
   ],
@@ -2100,7 +2100,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 1923,
+      "stars": 1974,
       "gained": 761
     }
   ],
@@ -2108,7 +2108,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 45505,
+      "stars": 45586,
       "gained": 2050
     }
   ],
@@ -2116,7 +2116,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 133506,
+      "stars": 133902,
       "gained": 3289
     }
   ],
@@ -2124,7 +2124,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 339588,
+      "stars": 339922,
       "gained": 694
     }
   ],
@@ -2132,7 +2132,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 91043,
+      "stars": 91150,
       "gained": 49
     }
   ],
@@ -2140,7 +2140,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 17243,
+      "stars": 17586,
       "gained": 231
     }
   ],
@@ -2148,7 +2148,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 20434,
+      "stars": 20594,
       "gained": 297
     }
   ],
@@ -2156,7 +2156,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 21323,
+      "stars": 21376,
       "gained": 59
     }
   ],
@@ -2164,7 +2164,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 3093,
+      "stars": 3234,
       "gained": 135
     }
   ],
@@ -2172,7 +2172,7 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 7215,
+      "stars": 7390,
       "gained": 28
     }
   ],
@@ -2180,8 +2180,16 @@
     {
       "date": "2026-12-05",
       "since": "daily",
-      "stars": 31392,
+      "stars": 31554,
       "gained": 66
+    }
+  ],
+  "stablyai/orca": [
+    {
+      "date": "2026-12-05",
+      "since": "weekly",
+      "stars": 157226,
+      "gained": 14211
     }
   ]
 }
