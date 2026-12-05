@@ -188,5 +188,45 @@
     "title": "热门设计系统规范集",
     "desc": "收集主流品牌设计系统 DESIGN.md，供编码智能体生成匹配 UI。",
     "useCase": "适合前端开发者利用 AI 编程助手快速复刻知名设计风格界面。"
+  },
+  "mattpocock/skills": {
+    "title": "工程师 AI 技能库",
+    "desc": "汇总工程师常用 AI Agent 技能与提示词",
+    "useCase": "适合开发自动化编码助手的工程师团队"
+  },
+  "bitcoin/bitcoin": {
+    "title": "比特币核心客户端",
+    "desc": "比特币官方参考实现，支持全节点运行",
+    "useCase": "适合运行全节点验证交易的矿工与开发者"
+  },
+  "thesysdev/openui": {
+    "title": "生成式 UI 标准",
+    "desc": "定义生成式 UI 的开放标准规范",
+    "useCase": "适合构建 AI 生成界面的前端团队"
+  },
+  "andrewyng/openworker": {
+    "title": "开放 AI Worker 框架",
+    "desc": "Andrew Ng 团队推出的 AI Worker 开源框架",
+    "useCase": "适合开发自主 AI 代理应用的工程师"
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+    "title": "计算机自学指南",
+    "desc": "提供自学计算机科学的结构化路径和资源",
+    "useCase": "适合想系统自学计算机科学的学生或转行者"
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "title": "Android 容器运行时",
+    "desc": "轻量级 LXC 风格容器，在 Android 和 Linux 原生运行完整发行版",
+    "useCase": "适合需在 Android 设备上运行完整 Linux 环境的开发者"
+  },
+  "BitterSecurity/Decepticon": {
+    "title": "自主红队代理",
+    "desc": "面向红队的自主黑客代理工具",
+    "useCase": "适合红队人员自动化渗透测试与攻击模拟"
+  },
+  "Infisical/infisical": {
+    "title": "开源密钥管理平台",
+    "desc": "管理密钥、证书、访问权限的开源平台",
+    "useCase": "适合需集中管理基础设施密钥证书的研发运维团队"
   }
 }

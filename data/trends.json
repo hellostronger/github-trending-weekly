@@ -566,6 +566,12 @@
       "since": "weekly",
       "stars": 60415,
       "gained": 933
+    },
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 60627,
+      "gained": 158
     }
   ],
   "tradermonty/claude-trading-skills": [
@@ -922,7 +928,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 16491,
+      "stars": 16492,
       "gained": 2963
     }
   ],
@@ -1034,7 +1040,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 35323,
+      "stars": 35324,
       "gained": 9864
     }
   ],
@@ -1382,7 +1388,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 80706,
+      "stars": 80708,
       "gained": 4550
     }
   ],
@@ -1474,7 +1480,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 71005,
+      "stars": 71007,
       "gained": 4236
     }
   ],
@@ -1736,6 +1742,12 @@
       "since": "daily",
       "stars": 21465,
       "gained": 290
+    },
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 21668,
+      "gained": 279
     }
   ],
   "cathrynlavery/diagram-design": [
@@ -1820,7 +1832,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 79203,
+      "stars": 79204,
       "gained": 4880
     }
   ],
@@ -1900,7 +1912,7 @@
     {
       "date": "2026-12-05",
       "since": "weekly",
-      "stars": 22103,
+      "stars": 22104,
       "gained": 4676
     }
   ],
@@ -2106,6 +2118,70 @@
       "since": "weekly",
       "stars": 133506,
       "gained": 3289
+    }
+  ],
+  "mattpocock/skills": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 339588,
+      "gained": 694
+    }
+  ],
+  "bitcoin/bitcoin": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 91043,
+      "gained": 49
+    }
+  ],
+  "thesysdev/openui": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 17243,
+      "gained": 231
+    }
+  ],
+  "andrewyng/openworker": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 20434,
+      "gained": 297
+    }
+  ],
+  "Universidade-Livre/ciencia-da-computacao": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 21323,
+      "gained": 59
+    }
+  ],
+  "ravindu644/Droidspaces-OSS": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 3093,
+      "gained": 135
+    }
+  ],
+  "BitterSecurity/Decepticon": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 7215,
+      "gained": 28
+    }
+  ],
+  "Infisical/infisical": [
+    {
+      "date": "2026-12-05",
+      "since": "daily",
+      "stars": 31392,
+      "gained": 66
     }
   ]
 }
