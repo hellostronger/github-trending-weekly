@@ -74,7 +74,7 @@ const COMPANY_MAP = {
   'sherlock-project': { zh: 'Sherlock Project', en: 'Sherlock Project' },
   'ag-ui-protocol': { zh: 'AG-UI', en: 'AG-UI' },
   hkuds: { zh: '港大数据智能实验室', en: 'HKU Data Intelligence Lab' },
-  openvinetoolkit: { zh: '英特尔', en: 'Intel' },
+  openvinotoolkit: { zh: '英特尔', en: 'Intel' },
   obsidianmd: { zh: 'Obsidian', en: 'Obsidian' },
 };
 
