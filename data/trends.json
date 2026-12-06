@@ -930,6 +930,12 @@
       "since": "weekly",
       "stars": 16588,
       "gained": 2963
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 16838,
+      "gained": 2930
     }
   ],
   "ggml-org/ggml": [
@@ -1042,6 +1048,12 @@
       "since": "weekly",
       "stars": 35324,
       "gained": 9864
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 35652,
+      "gained": 8163
     }
   ],
   "kajisho5/ffmpeg-skill": [
@@ -1214,6 +1226,12 @@
       "since": "weekly",
       "stars": 333027,
       "gained": 6175
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 333500,
+      "gained": 5922
     }
   ],
   "mvanhorn/last30days-skill": [
@@ -1390,6 +1408,12 @@
       "since": "weekly",
       "stars": 80838,
       "gained": 4550
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 81195,
+      "gained": 4425
     }
   ],
   "HKUDS/CLI-Anything": [
@@ -1748,6 +1772,12 @@
       "since": "daily",
       "stars": 21758,
       "gained": 279
+    },
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 21997,
+      "gained": 274
     }
   ],
   "cathrynlavery/diagram-design": [
@@ -1834,6 +1864,12 @@
       "since": "weekly",
       "stars": 79337,
       "gained": 4880
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 79697,
+      "gained": 4816
     }
   ],
   "zhouxiaoka/autoclip": [
@@ -1914,6 +1950,12 @@
       "since": "weekly",
       "stars": 22211,
       "gained": 4676
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 22446,
+      "gained": 4478
     }
   ],
   "jingyaogong/minimind": [
@@ -2102,6 +2144,12 @@
       "since": "weekly",
       "stars": 1974,
       "gained": 761
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 2068,
+      "gained": 864
     }
   ],
   "p-e-w/heretic": [
@@ -2110,6 +2158,12 @@
       "since": "weekly",
       "stars": 45586,
       "gained": 2050
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 45787,
+      "gained": 2158
     }
   ],
   "VoltAgent/awesome-design-md": [
@@ -2118,6 +2172,12 @@
       "since": "weekly",
       "stars": 133902,
       "gained": 3289
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 135282,
+      "gained": 4625
     }
   ],
   "mattpocock/skills": [
@@ -2126,6 +2186,12 @@
       "since": "daily",
       "stars": 339922,
       "gained": 694
+    },
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 340800,
+      "gained": 1125
     }
   ],
   "bitcoin/bitcoin": [
@@ -2134,6 +2200,12 @@
       "since": "daily",
       "stars": 91150,
       "gained": 49
+    },
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 91390,
+      "gained": 307
     }
   ],
   "thesysdev/openui": [
@@ -2142,6 +2214,12 @@
       "since": "daily",
       "stars": 17586,
       "gained": 231
+    },
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 18606,
+      "gained": 964
     }
   ],
   "andrewyng/openworker": [
@@ -2182,6 +2260,12 @@
       "since": "daily",
       "stars": 31554,
       "gained": 66
+    },
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 32212,
+      "gained": 499
     }
   ],
   "stablyai/orca": [
@@ -2190,6 +2274,52 @@
       "since": "weekly",
       "stars": 157226,
       "gained": 14211
+    },
+    {
+      "date": "2026-12-06",
+      "since": "weekly",
+      "stars": 159028,
+      "gained": 14537
+    }
+  ],
+  "jundot/omlx": [
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 24579,
+      "gained": 81
+    }
+  ],
+  "unslothai/unsloth": [
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 81383,
+      "gained": 181
+    }
+  ],
+  "Niko1221/Strata": [
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 52452,
+      "gained": 804
+    }
+  ],
+  "ggml-org/llama.cpp": [
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 137784,
+      "gained": 173
+    }
+  ],
+  "Alishahryar1/free-claude-code": [
+    {
+      "date": "2026-12-06",
+      "since": "daily",
+      "stars": 77580,
+      "gained": 397
     }
   ]
 }

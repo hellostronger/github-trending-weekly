@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "since": "weekly",
+    "top1": "anthropics/formal-math",
+    "top1Title": "形式化数学库",
+    "top1Stars": 2068
+  },
+  {
+    "date": "2026-12-06",
+    "since": "daily",
+    "top1": "Infisical/infisical",
+    "top1Title": "开源密钥管理平台",
+    "top1Stars": 32212
+  },
+  {
     "date": "2026-12-05",
     "since": "weekly",
     "top1": "anthropics/formal-math",

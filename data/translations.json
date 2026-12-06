@@ -233,5 +233,30 @@
     "title": "多AI助手管理工具",
     "desc": "统一管理多个AI编程助手，支持桌面/移动/远程运行",
     "useCase": "适合需同时调用Claude Code、Codex等多模型编程的开发者"
+  },
+  "jundot/omlx": {
+    "title": "苹果芯片LLM推理",
+    "desc": "Apple Silicon LLM推理服务，支持连续批处理与SSD缓存，菜单栏管理。",
+    "useCase": "适合在Mac上本地部署高性能LLM推理服务的开发者或研究人员。"
+  },
+  "unslothai/unsloth": {
+    "title": "本地LLM训练推理UI",
+    "desc": "提供本地图形界面运行和训练LLM及扩散模型，支持GGUF、MLX等多种格式。",
+    "useCase": "适合需要在本地离线训练、微调及推理大模型的AI工程师和研究者。"
+  },
+  "Niko1221/Strata": {
+    "title": "通用硬件大模型部署",
+    "desc": "支持全平台一键安装运行大模型推理引擎",
+    "useCase": "适合想在个人电脑上本地运行大模型的开发者和研究者"
+  },
+  "ggml-org/llama.cpp": {
+    "title": "C++ 大模型推理引擎",
+    "desc": "纯C/C++实现的大语言模型高效推理库",
+    "useCase": "适合需要在资源受限设备上部署大模型推理的工程师"
+  },
+  "Alishahryar1/free-claude-code": {
+    "title": "免费多模型编程工具",
+    "desc": "集成多种AI编码工具，提供免费Token，支持终端、IDE、浏览器多端使用。",
+    "useCase": "适合希望免费使用多种AI编码模型、跨终端开发的个人开发者"
   }
 }
