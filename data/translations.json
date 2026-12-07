@@ -258,5 +258,20 @@
     "title": "免费多模型编程工具",
     "desc": "集成多种AI编码工具，提供免费Token，支持终端、IDE、浏览器多端使用。",
     "useCase": "适合希望免费使用多种AI编码模型、跨终端开发的个人开发者"
+  },
+  "kunkundi/crossdesk": {
+    "title": "跨平台远程桌面",
+    "desc": "支持 Web 端访问的轻量级跨平台远程桌面软件",
+    "useCase": "适合需无客户端快速远程控制电脑的运维或个人用户"
+  },
+  "jesdga95/basalt": {
+    "title": "Blackwell 本地推理引擎",
+    "desc": "针对 NVIDIA Blackwell 优化的本地推理引擎",
+    "useCase": "适合需在 Blackwell GPU 上高性能部署大模型的 AI 团队"
+  },
+  "RinDig/icm-architect": {
+    "title": "ICM 工作区架构生成器",
+    "desc": "将流程、想法或问题转为 ICM 文件夹结构的智能体技能",
+    "useCase": "适合需快速构建或重构智能体工作区架构的开发者"
   }
 }

@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "since": "weekly",
+    "top1": "anthropics/formal-math",
+    "top1Title": "形式化数学库",
+    "top1Stars": 2181
+  },
+  {
+    "date": "2026-12-07",
+    "since": "daily",
+    "top1": "Niko1221/Strata",
+    "top1Title": "通用硬件大模型部署",
+    "top1Stars": 55284
+  },
+  {
     "date": "2026-12-06",
     "since": "weekly",
     "top1": "anthropics/formal-math",

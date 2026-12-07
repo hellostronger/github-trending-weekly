@@ -572,6 +572,12 @@
       "since": "daily",
       "stars": 60751,
       "gained": 158
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 61569,
+      "gained": 405
     }
   ],
   "tradermonty/claude-trading-skills": [
@@ -1054,6 +1060,12 @@
       "since": "weekly",
       "stars": 35652,
       "gained": 8163
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 36096,
+      "gained": 7983
     }
   ],
   "kajisho5/ffmpeg-skill": [
@@ -1414,6 +1426,12 @@
       "since": "weekly",
       "stars": 81195,
       "gained": 4425
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 81668,
+      "gained": 4233
     }
   ],
   "HKUDS/CLI-Anything": [
@@ -1870,6 +1888,12 @@
       "since": "weekly",
       "stars": 79697,
       "gained": 4816
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 80124,
+      "gained": 4658
     }
   ],
   "zhouxiaoka/autoclip": [
@@ -1956,6 +1980,12 @@
       "since": "weekly",
       "stars": 22446,
       "gained": 4478
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 22857,
+      "gained": 4162
     }
   ],
   "jingyaogong/minimind": [
@@ -2150,6 +2180,12 @@
       "since": "weekly",
       "stars": 2068,
       "gained": 864
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 2181,
+      "gained": 949
     }
   ],
   "p-e-w/heretic": [
@@ -2164,6 +2200,12 @@
       "since": "weekly",
       "stars": 45787,
       "gained": 2158
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 46175,
+      "gained": 2057
     }
   ],
   "VoltAgent/awesome-design-md": [
@@ -2178,6 +2220,12 @@
       "since": "weekly",
       "stars": 135282,
       "gained": 4625
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 136336,
+      "gained": 5939
     }
   ],
   "mattpocock/skills": [
@@ -2206,6 +2254,12 @@
       "since": "daily",
       "stars": 91390,
       "gained": 307
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 91944,
+      "gained": 276
     }
   ],
   "thesysdev/openui": [
@@ -2220,6 +2274,18 @@
       "since": "daily",
       "stars": 18606,
       "gained": 964
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 19945,
+      "gained": 3232
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 19945,
+      "gained": 1056
     }
   ],
   "andrewyng/openworker": [
@@ -2228,6 +2294,12 @@
       "since": "daily",
       "stars": 20594,
       "gained": 297
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 21739,
+      "gained": 427
     }
   ],
   "Universidade-Livre/ciencia-da-computacao": [
@@ -2266,6 +2338,12 @@
       "since": "daily",
       "stars": 32212,
       "gained": 499
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 32819,
+      "gained": 702
     }
   ],
   "stablyai/orca": [
@@ -2280,6 +2358,12 @@
       "since": "weekly",
       "stars": 159028,
       "gained": 14537
+    },
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 161904,
+      "gained": 15240
     }
   ],
   "jundot/omlx": [
@@ -2288,6 +2372,12 @@
       "since": "daily",
       "stars": 24579,
       "gained": 81
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 24890,
+      "gained": 306
     }
   ],
   "unslothai/unsloth": [
@@ -2296,6 +2386,12 @@
       "since": "daily",
       "stars": 81383,
       "gained": 181
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 81876,
+      "gained": 476
     }
   ],
   "Niko1221/Strata": [
@@ -2304,6 +2400,12 @@
       "since": "daily",
       "stars": 52452,
       "gained": 804
+    },
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 55284,
+      "gained": 1170
     }
   ],
   "ggml-org/llama.cpp": [
@@ -2320,6 +2422,30 @@
       "since": "daily",
       "stars": 77580,
       "gained": 397
+    }
+  ],
+  "kunkundi/crossdesk": [
+    {
+      "date": "2026-12-07",
+      "since": "weekly",
+      "stars": 12254,
+      "gained": 2822
+    }
+  ],
+  "jesdga95/basalt": [
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 3722,
+      "gained": 304
+    }
+  ],
+  "RinDig/icm-architect": [
+    {
+      "date": "2026-12-07",
+      "since": "daily",
+      "stars": 7831,
+      "gained": 2723
     }
   ]
 }
