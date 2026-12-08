@@ -578,6 +578,12 @@
       "since": "daily",
       "stars": 61569,
       "gained": 405
+    },
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 62004,
+      "gained": 400
     }
   ],
   "tradermonty/claude-trading-skills": [
@@ -1432,6 +1438,12 @@
       "since": "weekly",
       "stars": 81668,
       "gained": 4233
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 82194,
+      "gained": 3959
     }
   ],
   "HKUDS/CLI-Anything": [
@@ -2186,6 +2198,12 @@
       "since": "weekly",
       "stars": 2181,
       "gained": 949
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 2276,
+      "gained": 1039
     }
   ],
   "p-e-w/heretic": [
@@ -2206,6 +2224,12 @@
       "since": "weekly",
       "stars": 46175,
       "gained": 2057
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 46347,
+      "gained": 2245
     }
   ],
   "VoltAgent/awesome-design-md": [
@@ -2226,6 +2250,12 @@
       "since": "weekly",
       "stars": 136336,
       "gained": 5939
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 137205,
+      "gained": 6680
     }
   ],
   "mattpocock/skills": [
@@ -2260,6 +2290,12 @@
       "since": "daily",
       "stars": 91944,
       "gained": 276
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 92186,
+      "gained": 1243
     }
   ],
   "thesysdev/openui": [
@@ -2286,6 +2322,12 @@
       "since": "daily",
       "stars": 19945,
       "gained": 1056
+    },
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 21181,
+      "gained": 1182
     }
   ],
   "andrewyng/openworker": [
@@ -2300,6 +2342,12 @@
       "since": "daily",
       "stars": 21739,
       "gained": 427
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 22017,
+      "gained": 2146
     }
   ],
   "Universidade-Livre/ciencia-da-computacao": [
@@ -2364,6 +2412,12 @@
       "since": "weekly",
       "stars": 161904,
       "gained": 15240
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 165395,
+      "gained": 15894
     }
   ],
   "jundot/omlx": [
@@ -2378,6 +2432,12 @@
       "since": "daily",
       "stars": 24890,
       "gained": 306
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 25107,
+      "gained": 867
     }
   ],
   "unslothai/unsloth": [
@@ -2438,6 +2498,12 @@
       "since": "daily",
       "stars": 3722,
       "gained": 304
+    },
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 4376,
+      "gained": 1296
     }
   ],
   "RinDig/icm-architect": [
@@ -2446,6 +2512,76 @@
       "since": "daily",
       "stars": 7831,
       "gained": 2723
+    },
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 9602,
+      "gained": 1704
+    }
+  ],
+  "magnitudedev/magnitude": [
+    {
+      "date": "2026-12-08",
+      "since": "weekly",
+      "stars": 12431,
+      "gained": 2079
+    }
+  ],
+  "helm/helm": [
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 30650,
+      "gained": 17
+    }
+  ],
+  "ruvnet/ruflo": [
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 83193,
+      "gained": 135
+    }
+  ],
+  "prettier/prettier": [
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 52541,
+      "gained": 17
+    }
+  ],
+  "fluxcd/flux2": [
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 8604,
+      "gained": 5
+    }
+  ],
+  "rohitg00/ai-engineering-from-scratch": [
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 82159,
+      "gained": 219
+    }
+  ],
+  "elastic/elasticsearch": [
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 79008,
+      "gained": 40
+    }
+  ],
+  "nodejs/node": [
+    {
+      "date": "2026-12-08",
+      "since": "daily",
+      "stars": 123676,
+      "gained": 79
     }
   ]
 }

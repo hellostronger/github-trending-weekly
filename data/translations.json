@@ -273,5 +273,45 @@
     "title": "ICM 工作区架构生成器",
     "desc": "将流程、想法或问题转为 ICM 文件夹结构的智能体技能",
     "useCase": "适合需快速构建或重构智能体工作区架构的开发者"
+  },
+  "magnitudedev/magnitude": {
+    "title": "异构推理引擎",
+    "desc": "开源推理引擎，将模型分布到GPU、内存和SSD，让普通电脑也能运行大模型。",
+    "useCase": "适合无高端显卡、需在个人电脑本地运行大模型的开发者和研究者。"
+  },
+  "helm/helm": {
+    "title": "Kubernetes 包管理器",
+    "desc": "Kubernetes 应用包管理与部署工具",
+    "useCase": "适合需统一管理 K8s 应用发布的运维团队"
+  },
+  "ruvnet/ruflo": {
+    "title": "多智能体编排框架",
+    "desc": "支持自适应记忆与 RAG 的智能体协作平台",
+    "useCase": "适合构建自主协作 AI 代理系统的开发团队"
+  },
+  "prettier/prettier": {
+    "title": "代码格式化工具",
+    "desc": "强制统一风格的代码格式化工具",
+    "useCase": "适合前端团队统一代码风格减少审查争议"
+  },
+  "fluxcd/flux2": {
+    "title": "Kubernetes GitOps 持续交付",
+    "desc": "基于 GitOps 的 Kubernetes 持续交付工具",
+    "useCase": "适合采用 GitOps 管理 K8s 集群的运维团队"
+  },
+  "rohitg00/ai-engineering-from-scratch": {
+    "title": "AI工程从零实战",
+    "desc": "从零学习AI工程，构建并交付项目",
+    "useCase": "适合想系统入门AI工程的开发者自学"
+  },
+  "elastic/elasticsearch": {
+    "title": "分布式搜索引擎",
+    "desc": "开源分布式RESTful全文搜索引擎",
+    "useCase": "适合需要海量日志检索与实时分析的团队"
+  },
+  "nodejs/node": {
+    "title": "Node.js 运行时",
+    "desc": "高性能 JavaScript 运行时，支持异步 I/O",
+    "useCase": "适合构建高并发 Web 服务、CLI 工具或微服务的后端开发者"
   }
 }

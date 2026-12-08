@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "since": "weekly",
+    "top1": "VoltAgent/awesome-design-md",
+    "top1Title": "热门设计系统规范集",
+    "top1Stars": 137205
+  },
+  {
+    "date": "2026-12-08",
+    "since": "daily",
+    "top1": "ChromeDevTools/chrome-devtools-mcp",
+    "top1Title": "编码代理DevTools",
+    "top1Stars": 62004
+  },
+  {
     "date": "2026-12-07",
     "since": "weekly",
     "top1": "anthropics/formal-math",
