@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "since": "weekly",
+    "top1": "thesysdev/openui",
+    "top1Title": "生成式 UI 标准",
+    "top1Stars": 21933
+  },
+  {
+    "date": "2026-12-09",
+    "since": "daily",
+    "top1": "ChromeDevTools/chrome-devtools-mcp",
+    "top1Title": "编码代理DevTools",
+    "top1Stars": 62675
+  },
+  {
     "date": "2026-12-08",
     "since": "weekly",
     "top1": "VoltAgent/awesome-design-md",

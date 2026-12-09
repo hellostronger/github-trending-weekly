@@ -313,5 +313,25 @@
     "title": "Node.js 运行时",
     "desc": "高性能 JavaScript 运行时，支持异步 I/O",
     "useCase": "适合构建高并发 Web 服务、CLI 工具或微服务的后端开发者"
+  },
+  "hindsightai/hindsight": {
+    "title": "智能体记忆学习",
+    "desc": "为智能体提供可学习的长期记忆",
+    "useCase": "适合需要持久化智能体记忆的AI应用开发者"
+  },
+  "mksglu/context-mode": {
+    "title": "上下文精简插件",
+    "desc": "本地插件减少编码代理上下文占用",
+    "useCase": "适合使用Claude Code等代理需压缩上下文的开发者"
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "title": "本地AI全能工作室",
+    "desc": "免费开源桌面端本地AI工作室，集成聊天、生图、编程",
+    "useCase": "适合追求隐私、离线优先的个人开发者本地部署大模型全流程"
+  },
+  "langbot-app/LangBot": {
+    "title": "多平台智能机器人平台",
+    "desc": "生产级多平台机器人平台，支持Agent、知识库、插件系统",
+    "useCase": "适合企业开发团队快速构建接入微信、钉钉、飞书的知识库问答机器人"
   }
 }

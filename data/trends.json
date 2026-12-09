@@ -584,6 +584,12 @@
       "since": "daily",
       "stars": 62004,
       "gained": 400
+    },
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 62675,
+      "gained": 577
     }
   ],
   "tradermonty/claude-trading-skills": [
@@ -2256,6 +2262,12 @@
       "since": "weekly",
       "stars": 137205,
       "gained": 6680
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 137939,
+      "gained": 7273
     }
   ],
   "mattpocock/skills": [
@@ -2296,6 +2308,12 @@
       "since": "weekly",
       "stars": 92186,
       "gained": 1243
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 92250,
+      "gained": 1486
     }
   ],
   "thesysdev/openui": [
@@ -2328,6 +2346,12 @@
       "since": "daily",
       "stars": 21181,
       "gained": 1182
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 21933,
+      "gained": 5688
     }
   ],
   "andrewyng/openworker": [
@@ -2348,6 +2372,12 @@
       "since": "weekly",
       "stars": 22017,
       "gained": 2146
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 22434,
+      "gained": 2300
     }
   ],
   "Universidade-Livre/ciencia-da-computacao": [
@@ -2372,6 +2402,12 @@
       "since": "daily",
       "stars": 7390,
       "gained": 28
+    },
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 9559,
+      "gained": 602
     }
   ],
   "Infisical/infisical": [
@@ -2392,6 +2428,12 @@
       "since": "daily",
       "stars": 32819,
       "gained": 702
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 33465,
+      "gained": 2408
     }
   ],
   "stablyai/orca": [
@@ -2418,6 +2460,12 @@
       "since": "weekly",
       "stars": 165395,
       "gained": 15894
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 168582,
+      "gained": 17137
     }
   ],
   "jundot/omlx": [
@@ -2438,6 +2486,12 @@
       "since": "weekly",
       "stars": 25107,
       "gained": 867
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 25237,
+      "gained": 1007
     }
   ],
   "unslothai/unsloth": [
@@ -2452,6 +2506,12 @@
       "since": "daily",
       "stars": 81876,
       "gained": 476
+    },
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 82714,
+      "gained": 344
     }
   ],
   "Niko1221/Strata": [
@@ -2466,6 +2526,12 @@
       "since": "daily",
       "stars": 55284,
       "gained": 1170
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 58485,
+      "gained": 8036
     }
   ],
   "ggml-org/llama.cpp": [
@@ -2504,6 +2570,12 @@
       "since": "weekly",
       "stars": 4376,
       "gained": 1296
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 4925,
+      "gained": 1879
     }
   ],
   "RinDig/icm-architect": [
@@ -2526,6 +2598,18 @@
       "since": "weekly",
       "stars": 12431,
       "gained": 2079
+    },
+    {
+      "date": "2026-12-09",
+      "since": "weekly",
+      "stars": 14147,
+      "gained": 3172
+    },
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 14147,
+      "gained": 1585
     }
   ],
   "helm/helm": [
@@ -2542,6 +2626,12 @@
       "since": "daily",
       "stars": 83193,
       "gained": 135
+    },
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 83654,
+      "gained": 470
     }
   ],
   "prettier/prettier": [
@@ -2582,6 +2672,46 @@
       "since": "daily",
       "stars": 123676,
       "gained": 79
+    }
+  ],
+  "hindsightai/hindsight": [
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 66994,
+      "gained": 1563
+    }
+  ],
+  "mksglu/context-mode": [
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 35244,
+      "gained": 117
+    }
+  ],
+  "PurpleDoubleD/locally-uncensored": [
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 5852,
+      "gained": 463
+    }
+  ],
+  "langbot-app/LangBot": [
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 20344,
+      "gained": 282
+    }
+  ],
+  "ethanplusai/sellbird": [
+    {
+      "date": "2026-12-09",
+      "since": "daily",
+      "stars": 9432,
+      "gained": 241
     }
   ]
 }
