@@ -2268,6 +2268,12 @@
       "since": "weekly",
       "stars": 137939,
       "gained": 7273
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 138566,
+      "gained": 7360
     }
   ],
   "mattpocock/skills": [
@@ -2314,6 +2320,12 @@
       "since": "weekly",
       "stars": 92250,
       "gained": 1486
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 92305,
+      "gained": 1541
     }
   ],
   "thesysdev/openui": [
@@ -2352,6 +2364,12 @@
       "since": "weekly",
       "stars": 21933,
       "gained": 5688
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 22360,
+      "gained": 6157
     }
   ],
   "andrewyng/openworker": [
@@ -2378,6 +2396,12 @@
       "since": "weekly",
       "stars": 22434,
       "gained": 2300
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 22809,
+      "gained": 2660
     }
   ],
   "Universidade-Livre/ciencia-da-computacao": [
@@ -2434,6 +2458,12 @@
       "since": "weekly",
       "stars": 33465,
       "gained": 2408
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 33604,
+      "gained": 2562
     }
   ],
   "stablyai/orca": [
@@ -2466,6 +2496,12 @@
       "since": "weekly",
       "stars": 168582,
       "gained": 17137
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 172090,
+      "gained": 17969
     }
   ],
   "jundot/omlx": [
@@ -2492,6 +2528,12 @@
       "since": "weekly",
       "stars": 25237,
       "gained": 1007
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 25344,
+      "gained": 1097
     }
   ],
   "unslothai/unsloth": [
@@ -2532,6 +2574,12 @@
       "since": "weekly",
       "stars": 58485,
       "gained": 8036
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 59585,
+      "gained": 8593
     }
   ],
   "ggml-org/llama.cpp": [
@@ -2576,6 +2624,12 @@
       "since": "weekly",
       "stars": 4925,
       "gained": 1879
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 5532,
+      "gained": 2308
     }
   ],
   "RinDig/icm-architect": [
@@ -2610,6 +2664,18 @@
       "since": "daily",
       "stars": 14147,
       "gained": 1585
+    },
+    {
+      "date": "2026-12-11",
+      "since": "weekly",
+      "stars": 15949,
+      "gained": 4609
+    },
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 15949,
+      "gained": 1750
     }
   ],
   "helm/helm": [
@@ -2680,6 +2746,12 @@
       "since": "daily",
       "stars": 66994,
       "gained": 1563
+    },
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 69405,
+      "gained": 2236
     }
   ],
   "mksglu/context-mode": [
@@ -2688,6 +2760,12 @@
       "since": "daily",
       "stars": 35244,
       "gained": 117
+    },
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 35733,
+      "gained": 438
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -2704,6 +2782,12 @@
       "since": "daily",
       "stars": 20344,
       "gained": 282
+    },
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 21391,
+      "gained": 845
     }
   ],
   "ethanplusai/sellbird": [
@@ -2712,6 +2796,54 @@
       "since": "daily",
       "stars": 9432,
       "gained": 241
+    }
+  ],
+  "forcedotcom/sf-skills": [
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 1286,
+      "gained": 4
+    }
+  ],
+  "NousResearch/hermes-agent": [
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 270019,
+      "gained": 376
+    }
+  ],
+  "XiaomingX/ai-money-maker-handbook": [
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 10731,
+      "gained": 1193
+    }
+  ],
+  "zed-industries/gpui": [
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 4254,
+      "gained": 918
+    }
+  ],
+  "koala73/worldmonitor": [
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 92111,
+      "gained": 357
+    }
+  ],
+  "MiniMax-AI/minimax-code": [
+    {
+      "date": "2026-12-11",
+      "since": "daily",
+      "stars": 2874,
+      "gained": 200
     }
   ]
 }

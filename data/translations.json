@@ -333,5 +333,35 @@
     "title": "多平台智能机器人平台",
     "desc": "生产级多平台机器人平台，支持Agent、知识库、插件系统",
     "useCase": "适合企业开发团队快速构建接入微信、钉钉、飞书的知识库问答机器人"
+  },
+  "forcedotcom/sf-skills": {
+    "title": "SF Agent技能集",
+    "desc": "Salesforce 官方整理的 Agent 技能集合，兼容主流 AI 工具。",
+    "useCase": "适合需快速构建 Salesforce 智能体应用的开发团队"
+  },
+  "NousResearch/hermes-agent": {
+    "title": "自进化Agent",
+    "desc": "能随交互持续学习进化的智能体框架。",
+    "useCase": "适合想要可持续进化的个人助理或客服机器人项目团队"
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "title": "AI副业赚钱指南",
+    "desc": "汇总AI副业项目教程，助你利用AI赚取额外收入。",
+    "useCase": "适合想利用AI技能开展副业赚钱的个人开发者或自由职业者"
+  },
+  "zed-industries/gpui": {
+    "title": "GPUI Rust UI框架",
+    "desc": "Rust编写的GPU加速UI框架，融合即时与保留模式。",
+    "useCase": "适合开发高性能跨平台桌面应用的Rust开发者"
+  },
+  "koala73/worldmonitor": {
+    "title": "全球实时情报",
+    "desc": "提供实时地缘政治、冲突、航运咽喉、市场与国家风险的仪表盘与API。",
+    "useCase": "适合需监控全球地缘风险、航运咽喉及市场动态的分析师与决策团队"
+  },
+  "MiniMax-AI/minimax-code": {
+    "title": "MiniMax代码",
+    "desc": "在成本与注意力约束下提供智能代码生成与优化的工具。",
+    "useCase": "适合资源受限、需快速生成高质量代码的独立开发者与小型团队"
   }
 }

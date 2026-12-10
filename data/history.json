@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "since": "weekly",
+    "top1": "thesysdev/openui",
+    "top1Title": "生成式 UI 标准",
+    "top1Stars": 22360
+  },
+  {
+    "date": "2026-12-11",
+    "since": "daily",
+    "top1": "langbot-app/LangBot",
+    "top1Title": "多平台智能机器人平台",
+    "top1Stars": 21391
+  },
+  {
     "date": "2026-12-09",
     "since": "weekly",
     "top1": "thesysdev/openui",
