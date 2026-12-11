@@ -2274,6 +2274,12 @@
       "since": "weekly",
       "stars": 138566,
       "gained": 7360
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 139084,
+      "gained": 6790
     }
   ],
   "mattpocock/skills": [
@@ -2370,6 +2376,12 @@
       "since": "weekly",
       "stars": 22360,
       "gained": 6157
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 22706,
+      "gained": 5893
     }
   ],
   "andrewyng/openworker": [
@@ -2402,6 +2414,12 @@
       "since": "weekly",
       "stars": 22809,
       "gained": 2660
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 23170,
+      "gained": 2909
     }
   ],
   "Universidade-Livre/ciencia-da-computacao": [
@@ -2432,6 +2450,12 @@
       "since": "daily",
       "stars": 9559,
       "gained": 602
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 10951,
+      "gained": 3337
     }
   ],
   "Infisical/infisical": [
@@ -2464,6 +2488,12 @@
       "since": "weekly",
       "stars": 33604,
       "gained": 2562
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 33746,
+      "gained": 2610
     }
   ],
   "stablyai/orca": [
@@ -2534,6 +2564,12 @@
       "since": "weekly",
       "stars": 25344,
       "gained": 1097
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 25456,
+      "gained": 1179
     }
   ],
   "unslothai/unsloth": [
@@ -2580,6 +2616,12 @@
       "since": "weekly",
       "stars": 59585,
       "gained": 8593
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 60498,
+      "gained": 9398
     }
   ],
   "ggml-org/llama.cpp": [
@@ -2630,6 +2672,12 @@
       "since": "weekly",
       "stars": 5532,
       "gained": 2308
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 6020,
+      "gained": 2859
     }
   ],
   "RinDig/icm-architect": [
@@ -2676,6 +2724,12 @@
       "since": "daily",
       "stars": 15949,
       "gained": 1750
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 17375,
+      "gained": 6347
     }
   ],
   "helm/helm": [
@@ -2752,6 +2806,12 @@
       "since": "daily",
       "stars": 69405,
       "gained": 2236
+    },
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 70629,
+      "gained": 1288
     }
   ],
   "mksglu/context-mode": [
@@ -2766,6 +2826,12 @@
       "since": "daily",
       "stars": 35733,
       "gained": 438
+    },
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 36413,
+      "gained": 469
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -2788,6 +2854,18 @@
       "since": "daily",
       "stars": 21391,
       "gained": 845
+    },
+    {
+      "date": "2026-12-12",
+      "since": "weekly",
+      "stars": 22847,
+      "gained": 1916
+    },
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 22847,
+      "gained": 1555
     }
   ],
   "ethanplusai/sellbird": [
@@ -2804,6 +2882,12 @@
       "since": "daily",
       "stars": 1286,
       "gained": 4
+    },
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 1466,
+      "gained": 213
     }
   ],
   "NousResearch/hermes-agent": [
@@ -2836,6 +2920,12 @@
       "since": "daily",
       "stars": 92111,
       "gained": 357
+    },
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 92792,
+      "gained": 673
     }
   ],
   "MiniMax-AI/minimax-code": [
@@ -2844,6 +2934,44 @@
       "since": "daily",
       "stars": 2874,
       "gained": 200
+    },
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 3274,
+      "gained": 413
+    }
+  ],
+  "cloudflare/security-audit-skill": [
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 84808,
+      "gained": 453
+    }
+  ],
+  "KKKKhazix/khazix-skills": [
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 23396,
+      "gained": 175
+    }
+  ],
+  "MervinPraison/PraisonAI": [
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 9988,
+      "gained": 24
+    }
+  ],
+  "DietrichGebert/ponytail": [
+    {
+      "date": "2026-12-12",
+      "since": "daily",
+      "stars": 209109,
+      "gained": 645
     }
   ]
 }
