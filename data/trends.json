@@ -2382,6 +2382,12 @@
       "since": "weekly",
       "stars": 22706,
       "gained": 5893
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 23016,
+      "gained": 5928
     }
   ],
   "andrewyng/openworker": [
@@ -2420,6 +2426,12 @@
       "since": "weekly",
       "stars": 23170,
       "gained": 2909
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 23307,
+      "gained": 2919
     }
   ],
   "Universidade-Livre/ciencia-da-computacao": [
@@ -2456,6 +2468,12 @@
       "since": "weekly",
       "stars": 10951,
       "gained": 3337
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 11217,
+      "gained": 3748
     }
   ],
   "Infisical/infisical": [
@@ -2494,6 +2512,12 @@
       "since": "weekly",
       "stars": 33746,
       "gained": 2610
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 33846,
+      "gained": 2684
     }
   ],
   "stablyai/orca": [
@@ -2532,6 +2556,12 @@
       "since": "weekly",
       "stars": 172090,
       "gained": 17969
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 177283,
+      "gained": 19578
     }
   ],
   "jundot/omlx": [
@@ -2622,6 +2652,12 @@
       "since": "weekly",
       "stars": 60498,
       "gained": 9398
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 61253,
+      "gained": 9831
     }
   ],
   "ggml-org/llama.cpp": [
@@ -2678,6 +2714,12 @@
       "since": "weekly",
       "stars": 6020,
       "gained": 2859
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 6348,
+      "gained": 3232
     }
   ],
   "RinDig/icm-architect": [
@@ -2730,6 +2772,12 @@
       "since": "weekly",
       "stars": 17375,
       "gained": 6347
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 18151,
+      "gained": 7587
     }
   ],
   "helm/helm": [
@@ -2832,6 +2880,18 @@
       "since": "daily",
       "stars": 36413,
       "gained": 469
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 37576,
+      "gained": 1630
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 37576,
+      "gained": 1273
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -2866,6 +2926,18 @@
       "since": "daily",
       "stars": 22847,
       "gained": 1555
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 23694,
+      "gained": 3346
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 23694,
+      "gained": 926
     }
   ],
   "ethanplusai/sellbird": [
@@ -2896,6 +2968,12 @@
       "since": "daily",
       "stars": 270019,
       "gained": 376
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 270939,
+      "gained": 336
     }
   ],
   "XiaomingX/ai-money-maker-handbook": [
@@ -2912,6 +2990,12 @@
       "since": "daily",
       "stars": 4254,
       "gained": 918
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 5797,
+      "gained": 648
     }
   ],
   "koala73/worldmonitor": [
@@ -2926,6 +3010,12 @@
       "since": "daily",
       "stars": 92792,
       "gained": 673
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 93325,
+      "gained": 608
     }
   ],
   "MiniMax-AI/minimax-code": [
@@ -2948,6 +3038,12 @@
       "since": "daily",
       "stars": 84808,
       "gained": 453
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 86007,
+      "gained": 1418
     }
   ],
   "KKKKhazix/khazix-skills": [
@@ -2972,6 +3068,36 @@
       "since": "daily",
       "stars": 209109,
       "gained": 645
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 210183,
+      "gained": 1110
+    }
+  ],
+  "BaaRai/ARTEX": [
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 38783,
+      "gained": 1068
+    }
+  ],
+  "PathOfBuildingCommunity/PathOfBuilding-PoE2": [
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 2161,
+      "gained": 108
+    }
+  ],
+  "CopilotKit/OpenBot": [
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 15388,
+      "gained": 223
     }
   ]
 }

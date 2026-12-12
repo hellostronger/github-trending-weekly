@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "since": "weekly",
+    "top1": "magnitudedev/magnitude",
+    "top1Title": "异构推理引擎",
+    "top1Stars": 18151
+  },
+  {
+    "date": "2026-12-13",
+    "since": "daily",
+    "top1": "mksglu/context-mode",
+    "top1Title": "上下文精简插件",
+    "top1Stars": 37576
+  },
+  {
     "date": "2026-12-12",
     "since": "weekly",
     "top1": "magnitudedev/magnitude",
