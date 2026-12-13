@@ -2386,8 +2386,8 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 23016,
-      "gained": 5928
+      "stars": 23321,
+      "gained": 5302
     }
   ],
   "andrewyng/openworker": [
@@ -2472,8 +2472,8 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 11217,
-      "gained": 3748
+      "stars": 11490,
+      "gained": 3784
     }
   ],
   "Infisical/infisical": [
@@ -2560,8 +2560,8 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 177283,
-      "gained": 19578
+      "stars": 179079,
+      "gained": 19818
     }
   ],
   "jundot/omlx": [
@@ -2656,8 +2656,8 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 61253,
-      "gained": 9831
+      "stars": 62214,
+      "gained": 9798
     }
   ],
   "ggml-org/llama.cpp": [
@@ -2718,8 +2718,8 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 6348,
-      "gained": 3232
+      "stars": 6661,
+      "gained": 3362
     }
   ],
   "RinDig/icm-architect": [
@@ -2734,6 +2734,12 @@
       "since": "daily",
       "stars": 9602,
       "gained": 1704
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 11868,
+      "gained": 6557
     }
   ],
   "magnitudedev/magnitude": [
@@ -2776,8 +2782,8 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 18151,
-      "gained": 7587
+      "stars": 18782,
+      "gained": 8325
     }
   ],
   "helm/helm": [
@@ -2884,14 +2890,14 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 37576,
-      "gained": 1630
+      "stars": 38591,
+      "gained": 2655
     },
     {
       "date": "2026-12-13",
       "since": "daily",
-      "stars": 37576,
-      "gained": 1273
+      "stars": 38591,
+      "gained": 1067
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -2930,8 +2936,8 @@
     {
       "date": "2026-12-13",
       "since": "weekly",
-      "stars": 23694,
-      "gained": 3346
+      "stars": 24344,
+      "gained": 4248
     },
     {
       "date": "2026-12-13",
@@ -2972,8 +2978,8 @@
     {
       "date": "2026-12-13",
       "since": "daily",
-      "stars": 270939,
-      "gained": 336
+      "stars": 271457,
+      "gained": 579
     }
   ],
   "XiaomingX/ai-money-maker-handbook": [
@@ -3014,8 +3020,14 @@
     {
       "date": "2026-12-13",
       "since": "daily",
-      "stars": 93325,
-      "gained": 608
+      "stars": 93898,
+      "gained": 606
+    },
+    {
+      "date": "2026-12-13",
+      "since": "weekly",
+      "stars": 93898,
+      "gained": 1817
     }
   ],
   "MiniMax-AI/minimax-code": [
@@ -3042,8 +3054,8 @@
     {
       "date": "2026-12-13",
       "since": "daily",
-      "stars": 86007,
-      "gained": 1418
+      "stars": 86740,
+      "gained": 835
     }
   ],
   "KKKKhazix/khazix-skills": [
@@ -3060,6 +3072,12 @@
       "since": "daily",
       "stars": 9988,
       "gained": 24
+    },
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 10185,
+      "gained": 27
     }
   ],
   "DietrichGebert/ponytail": [
@@ -3072,8 +3090,8 @@
     {
       "date": "2026-12-13",
       "since": "daily",
-      "stars": 210183,
-      "gained": 1110
+      "stars": 211431,
+      "gained": 1323
     }
   ],
   "BaaRai/ARTEX": [
@@ -3098,6 +3116,38 @@
       "since": "daily",
       "stars": 15388,
       "gained": 223
+    }
+  ],
+  "twobirdsfly/Hentai-Park": [
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 11150,
+      "gained": 1651
+    }
+  ],
+  "KeygraphHQ/shannon": [
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 53184,
+      "gained": 78
+    }
+  ],
+  "AlexsJones/llmfit": [
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 40044,
+      "gained": 193
+    }
+  ],
+  "shiyu-coder/Kronos": [
+    {
+      "date": "2026-12-13",
+      "since": "daily",
+      "stars": 48929,
+      "gained": 65
     }
   ]
 }

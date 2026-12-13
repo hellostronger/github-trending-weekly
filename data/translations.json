@@ -398,5 +398,25 @@
     "title": "开源自托管AI Bot",
     "desc": "生产就绪的开源自托管AI机器人，支持任意模型与工具",
     "useCase": "适合需自托管、全栈定制AI聊天机器人的产品团队"
+  },
+  "twobirdsfly/Hentai-Park": {
+    "title": "成人内容聚合客户端",
+    "desc": "跨平台聚合图集、视频、音声、小说、游戏资源，支持搜索、订阅、离线下载",
+    "useCase": "适合需要本地隐私浏览成人资源的个人用户"
+  },
+  "KeygraphHQ/shannon": {
+    "title": "AI 渗透测试工具",
+    "desc": "基于源码分析的 AI 渗透测试器，自动发现并验证 Web/API 漏洞",
+    "useCase": "适合安全团队在上线前自动化验证 Web 应用漏洞"
+  },
+  "AlexsJones/llmfit": {
+    "title": "LLM硬件适配工具",
+    "desc": "一键检测硬件可运行的大模型",
+    "useCase": "适合需快速筛选本地可部署大模型的开发者"
+  },
+  "shiyu-coder/Kronos": {
+    "title": "金融市场基础模型",
+    "desc": "面向金融市场语言的基础大模型",
+    "useCase": "适合量化研究员构建金融预测与分析应用"
   }
 }
