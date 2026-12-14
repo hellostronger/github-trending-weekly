@@ -418,5 +418,25 @@
     "title": "金融市场基础模型",
     "desc": "面向金融市场语言的基础大模型",
     "useCase": "适合量化研究员构建金融预测与分析应用"
+  },
+  "heygen-com/hyperframes": {
+    "title": "AI视频编辑器",
+    "desc": "开源AI视频编辑器，支持HTML渲染MP4",
+    "useCase": "适合需快速生成或二次创作视频的内容团队"
+  },
+  "abhinavxd/libredesk": {
+    "title": "自托管客服系统",
+    "desc": "单二进制自托管轻量客服工单系统",
+    "useCase": "适合中小团队自建低维护成本客服平台"
+  },
+  "horizon-rust/horizon": {
+    "title": "Rust 重写 Minecraft",
+    "desc": "用 Rust 重写的 Minecraft 26.3 版本",
+    "useCase": "适合想体验高性能 Rust 版 Minecraft 的玩家"
+  },
+  "openai/skills": {
+    "title": "Codex 技能目录",
+    "desc": "为 Codex 提供技能插件的官方目录",
+    "useCase": "适合开发者扩展 Codex 功能、快速集成技能"
   }
 }
