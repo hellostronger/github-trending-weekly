@@ -1256,6 +1256,12 @@
       "since": "weekly",
       "stars": 333500,
       "gained": 5922
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 338431,
+      "gained": 589
     }
   ],
   "mvanhorn/last30days-skill": [
@@ -2294,6 +2300,12 @@
       "since": "daily",
       "stars": 340800,
       "gained": 1125
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 348137,
+      "gained": 904
     }
   ],
   "bitcoin/bitcoin": [
@@ -2480,6 +2492,18 @@
       "since": "weekly",
       "stars": 13376,
       "gained": 3924
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 15710,
+      "gained": 4770
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 15710,
+      "gained": 1689
     }
   ],
   "Infisical/infisical": [
@@ -2574,6 +2598,12 @@
       "since": "weekly",
       "stars": 182391,
       "gained": 19830
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 185782,
+      "gained": 20076
     }
   ],
   "jundot/omlx": [
@@ -2750,6 +2780,12 @@
       "since": "weekly",
       "stars": 7033,
       "gained": 3397
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 7369,
+      "gained": 3262
     }
   ],
   "RinDig/icm-architect": [
@@ -2776,6 +2812,12 @@
       "since": "weekly",
       "stars": 12257,
       "gained": 5251
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 12701,
+      "gained": 4326
     }
   ],
   "magnitudedev/magnitude": [
@@ -2826,6 +2868,12 @@
       "since": "weekly",
       "stars": 19451,
       "gained": 8800
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 20415,
+      "gained": 8440
     }
   ],
   "helm/helm": [
@@ -2908,6 +2956,12 @@
       "since": "daily",
       "stars": 70629,
       "gained": 1288
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 73662,
+      "gained": 8313
     }
   ],
   "mksglu/context-mode": [
@@ -2952,6 +3006,18 @@
       "since": "daily",
       "stars": 40073,
       "gained": 1524
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 41082,
+      "gained": 4998
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 41082,
+      "gained": 970
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -2966,6 +3032,12 @@
       "since": "weekly",
       "stars": 8962,
       "gained": 3362
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 9326,
+      "gained": 3737
     }
   ],
   "langbot-app/LangBot": [
@@ -3010,6 +3082,12 @@
       "since": "weekly",
       "stars": 24708,
       "gained": 4981
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 25027,
+      "gained": 5089
     }
   ],
   "ethanplusai/sellbird": [
@@ -3052,6 +3130,12 @@
       "since": "daily",
       "stars": 272111,
       "gained": 676
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 272930,
+      "gained": 671
     }
   ],
   "XiaomingX/ai-money-maker-handbook": [
@@ -3106,6 +3190,12 @@
       "since": "weekly",
       "stars": 94700,
       "gained": 2340
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 94972,
+      "gained": 3140
     }
   ],
   "MiniMax-AI/minimax-code": [
@@ -3208,6 +3298,12 @@
       "since": "daily",
       "stars": 14654,
       "gained": 3388
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 17230,
+      "gained": 2655
     }
   ],
   "KeygraphHQ/shannon": [
@@ -3244,6 +3340,12 @@
       "since": "daily",
       "stars": 48929,
       "gained": 65
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 49415,
+      "gained": 109
     }
   ],
   "heygen-com/hyperframes": [
@@ -3252,6 +3354,12 @@
       "since": "daily",
       "stars": 103433,
       "gained": 2731
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 106482,
+      "gained": 3188
     }
   ],
   "abhinavxd/libredesk": [
@@ -3268,6 +3376,12 @@
       "since": "daily",
       "stars": 12548,
       "gained": 131
+    },
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 13860,
+      "gained": 1215
     }
   ],
   "openai/skills": [
@@ -3276,6 +3390,14 @@
       "since": "daily",
       "stars": 29738,
       "gained": 99
+    }
+  ],
+  "danieldaeschle/rusty-teams": [
+    {
+      "date": "2026-12-16",
+      "since": "daily",
+      "stars": 1751,
+      "gained": 616
     }
   ]
 }

@@ -438,5 +438,10 @@
     "title": "Codex 技能目录",
     "desc": "为 Codex 提供技能插件的官方目录",
     "useCase": "适合开发者扩展 Codex 功能、快速集成技能"
+  },
+  "danieldaeschle/rusty-teams": {
+    "title": "原生 Teams 客户端",
+    "desc": "基于 Rust 开发的高性能原生 Microsoft Teams 聊天客户端。",
+    "useCase": "适合追求流畅体验、需本地原生客户端替代网页版的 Teams 用户。"
   }
 }
