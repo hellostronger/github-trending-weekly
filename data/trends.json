@@ -2496,8 +2496,8 @@
     {
       "date": "2026-12-16",
       "since": "weekly",
-      "stars": 15710,
-      "gained": 4770
+      "stars": 17238,
+      "gained": 5745
     },
     {
       "date": "2026-12-16",
@@ -2784,8 +2784,8 @@
     {
       "date": "2026-12-16",
       "since": "weekly",
-      "stars": 7369,
-      "gained": 3262
+      "stars": 7570,
+      "gained": 2937
     }
   ],
   "RinDig/icm-architect": [
@@ -2872,8 +2872,8 @@
     {
       "date": "2026-12-16",
       "since": "weekly",
-      "stars": 20415,
-      "gained": 8440
+      "stars": 20908,
+      "gained": 7804
     }
   ],
   "helm/helm": [
@@ -3010,8 +3010,8 @@
     {
       "date": "2026-12-16",
       "since": "weekly",
-      "stars": 41082,
-      "gained": 4998
+      "stars": 41596,
+      "gained": 5826
     },
     {
       "date": "2026-12-16",
@@ -3036,8 +3036,8 @@
     {
       "date": "2026-12-16",
       "since": "weekly",
-      "stars": 9326,
-      "gained": 3737
+      "stars": 9524,
+      "gained": 3996
     }
   ],
   "langbot-app/LangBot": [
@@ -3086,8 +3086,8 @@
     {
       "date": "2026-12-16",
       "since": "weekly",
-      "stars": 25027,
-      "gained": 5089
+      "stars": 25209,
+      "gained": 5036
     }
   ],
   "ethanplusai/sellbird": [
@@ -3194,8 +3194,8 @@
     {
       "date": "2026-12-16",
       "since": "weekly",
-      "stars": 94972,
-      "gained": 3140
+      "stars": 95134,
+      "gained": 3337
     }
   ],
   "MiniMax-AI/minimax-code": [
@@ -3210,6 +3210,12 @@
       "since": "daily",
       "stars": 3274,
       "gained": 413
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 3654,
+      "gained": 1218
     }
   ],
   "cloudflare/security-audit-skill": [
@@ -3232,6 +3238,12 @@
       "since": "daily",
       "stars": 23396,
       "gained": 175
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 23926,
+      "gained": 1038
     }
   ],
   "MervinPraison/PraisonAI": [
@@ -3304,6 +3316,12 @@
       "since": "daily",
       "stars": 17230,
       "gained": 2655
+    },
+    {
+      "date": "2026-12-16",
+      "since": "weekly",
+      "stars": 18341,
+      "gained": 11968
     }
   ],
   "KeygraphHQ/shannon": [
