@@ -443,5 +443,30 @@
     "title": "原生 Teams 客户端",
     "desc": "基于 Rust 开发的高性能原生 Microsoft Teams 聊天客户端。",
     "useCase": "适合追求流畅体验、需本地原生客户端替代网页版的 Teams 用户。"
+  },
+  "openai/plugins": {
+    "title": "OpenAI 插件系统",
+    "desc": "ChatGPT 官方插件规范与示例",
+    "useCase": "适合想为 ChatGPT 开发扩展功能的开发者"
+  },
+  "shanraisshan/claude-code-best-practice": {
+    "title": "Claude Code 最佳实践",
+    "desc": "从氛围编程到智能体工程的实战指南",
+    "useCase": "适合想提升 Claude Code 使用效率的开发者"
+  },
+  "Zaneris/passenger": {
+    "title": "开源跨平台C# IDE",
+    "desc": "基于Avalonia构建的开源C#/.NET IDE，支持热重载、性能分析与XAML工具。",
+    "useCase": "适合寻求Visual Studio轻量级跨平台替代品的C#/.NET开发者。"
+  },
+  "jamwithai/production-agentic-rag-course": {
+    "title": "Agentic RAG 实战课程",
+    "desc": "面向生产环境的 Agentic RAG 系统构建实战教程。",
+    "useCase": "适合想落地 Agentic RAG 技术的后端工程师与AI应用开发者。"
+  },
+  "vllm-project/vllm-ascend": {
+    "title": "vLLM 昇腾插件",
+    "desc": "为 vLLM 提供华为昇腾 NPU 硬件支持的社区插件",
+    "useCase": "适合在昇腾服务器上部署高性能大模型推理服务的算法工程师"
   }
 }

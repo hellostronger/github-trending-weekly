@@ -2306,6 +2306,12 @@
       "since": "daily",
       "stars": 348137,
       "gained": 904
+    },
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 350038,
+      "gained": 1313
     }
   ],
   "bitcoin/bitcoin": [
@@ -2504,6 +2510,18 @@
       "since": "daily",
       "stars": 15710,
       "gained": 1689
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 18353,
+      "gained": 7756
+    },
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 18353,
+      "gained": 2614
     }
   ],
   "Infisical/infisical": [
@@ -2786,6 +2804,12 @@
       "since": "weekly",
       "stars": 7570,
       "gained": 2937
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 7801,
+      "gained": 2714
     }
   ],
   "RinDig/icm-architect": [
@@ -2874,6 +2898,12 @@
       "since": "weekly",
       "stars": 20908,
       "gained": 7804
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 21402,
+      "gained": 6972
     }
   ],
   "helm/helm": [
@@ -3018,6 +3048,12 @@
       "since": "daily",
       "stars": 41082,
       "gained": 970
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 41898,
+      "gained": 6499
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -3038,6 +3074,12 @@
       "since": "weekly",
       "stars": 9524,
       "gained": 3996
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 9688,
+      "gained": 3813
     }
   ],
   "langbot-app/LangBot": [
@@ -3088,6 +3130,12 @@
       "since": "weekly",
       "stars": 25209,
       "gained": 5036
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 25412,
+      "gained": 5035
     }
   ],
   "ethanplusai/sellbird": [
@@ -3196,6 +3244,12 @@
       "since": "weekly",
       "stars": 95134,
       "gained": 3337
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 95290,
+      "gained": 3507
     }
   ],
   "MiniMax-AI/minimax-code": [
@@ -3216,6 +3270,12 @@
       "since": "weekly",
       "stars": 3654,
       "gained": 1218
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 3717,
+      "gained": 1071
     }
   ],
   "cloudflare/security-audit-skill": [
@@ -3244,6 +3304,12 @@
       "since": "weekly",
       "stars": 23926,
       "gained": 1038
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 24028,
+      "gained": 1082
     }
   ],
   "MervinPraison/PraisonAI": [
@@ -3322,6 +3388,12 @@
       "since": "weekly",
       "stars": 18341,
       "gained": 11968
+    },
+    {
+      "date": "2026-12-17",
+      "since": "weekly",
+      "stars": 18878,
+      "gained": 12710
     }
   ],
   "KeygraphHQ/shannon": [
@@ -3378,6 +3450,12 @@
       "since": "daily",
       "stars": 106482,
       "gained": 3188
+    },
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 109132,
+      "gained": 2118
     }
   ],
   "abhinavxd/libredesk": [
@@ -3400,6 +3478,12 @@
       "since": "daily",
       "stars": 13860,
       "gained": 1215
+    },
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 14980,
+      "gained": 1040
     }
   ],
   "openai/skills": [
@@ -3416,6 +3500,52 @@
       "since": "daily",
       "stars": 1751,
       "gained": 616
+    },
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 2773,
+      "gained": 825
+    }
+  ],
+  "openai/plugins": [
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 10493,
+      "gained": 620
+    }
+  ],
+  "shanraisshan/claude-code-best-practice": [
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 71698,
+      "gained": 753
+    }
+  ],
+  "Zaneris/passenger": [
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 1991,
+      "gained": 523
+    }
+  ],
+  "jamwithai/production-agentic-rag-course": [
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 11059,
+      "gained": 173
+    }
+  ],
+  "vllm-project/vllm-ascend": [
+    {
+      "date": "2026-12-17",
+      "since": "daily",
+      "stars": 3419,
+      "gained": 6
     }
   ]
 }
