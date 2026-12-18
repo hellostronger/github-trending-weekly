@@ -468,5 +468,25 @@
     "title": "vLLM 昇腾插件",
     "desc": "为 vLLM 提供华为昇腾 NPU 硬件支持的社区插件",
     "useCase": "适合在昇腾服务器上部署高性能大模型推理服务的算法工程师"
+  },
+  "google-gemini/gemini-skills": {
+    "title": "Gemini 技能库",
+    "desc": "为 Gemini API 提供可复用技能组件",
+    "useCase": "适合构建基于 Gemini 的智能体应用的开发者"
+  },
+  "gofiber/fiber": {
+    "title": "Go 高性能 Web 框架",
+    "desc": "受 Express 启发的 Go 语言 Web 框架",
+    "useCase": "适合追求高吞吐、低延迟的 Go 后端服务开发"
+  },
+  "commaai/openpilot": {
+    "title": "开源自动驾驶OS",
+    "desc": "为300+车型提供高级辅助驾驶功能的开源机器人操作系统",
+    "useCase": "适合汽车爱好者与开发者二次开发L2级辅助驾驶"
+  },
+  "aquasecurity/trivy": {
+    "title": "全方位漏洞扫描器",
+    "desc": "扫描容器、K8s、代码仓库等漏洞、配置错误与密钥",
+    "useCase": "适合DevOps团队在CI/CD流水线中自动化安全合规检查"
   }
 }

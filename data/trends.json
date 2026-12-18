@@ -2312,6 +2312,12 @@
       "since": "daily",
       "stars": 350038,
       "gained": 1313
+    },
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 351228,
+      "gained": 1347
     }
   ],
   "bitcoin/bitcoin": [
@@ -2522,6 +2528,18 @@
       "since": "daily",
       "stars": 18353,
       "gained": 2614
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 19464,
+      "gained": 8324
+    },
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 19464,
+      "gained": 1419
     }
   ],
   "Infisical/infisical": [
@@ -2904,6 +2922,12 @@
       "since": "weekly",
       "stars": 21402,
       "gained": 6972
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 21923,
+      "gained": 5835
     }
   ],
   "helm/helm": [
@@ -3054,6 +3078,12 @@
       "since": "weekly",
       "stars": 41898,
       "gained": 6499
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 42251,
+      "gained": 6461
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -3136,6 +3166,12 @@
       "since": "weekly",
       "stars": 25412,
       "gained": 5035
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 25678,
+      "gained": 4378
     }
   ],
   "ethanplusai/sellbird": [
@@ -3250,6 +3286,12 @@
       "since": "weekly",
       "stars": 95290,
       "gained": 3507
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 95475,
+      "gained": 3418
     }
   ],
   "MiniMax-AI/minimax-code": [
@@ -3276,6 +3318,12 @@
       "since": "weekly",
       "stars": 3717,
       "gained": 1071
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 3808,
+      "gained": 940
     }
   ],
   "cloudflare/security-audit-skill": [
@@ -3310,6 +3358,12 @@
       "since": "weekly",
       "stars": 24028,
       "gained": 1082
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 24164,
+      "gained": 952
     }
   ],
   "MervinPraison/PraisonAI": [
@@ -3394,6 +3448,12 @@
       "since": "weekly",
       "stars": 18878,
       "gained": 12710
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 19535,
+      "gained": 13305
     }
   ],
   "KeygraphHQ/shannon": [
@@ -3506,6 +3566,12 @@
       "since": "daily",
       "stars": 2773,
       "gained": 825
+    },
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 3138,
+      "gained": 670
     }
   ],
   "openai/plugins": [
@@ -3514,6 +3580,18 @@
       "since": "daily",
       "stars": 10493,
       "gained": 620
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 11613,
+      "gained": 2209
+    },
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 11613,
+      "gained": 1248
     }
   ],
   "shanraisshan/claude-code-best-practice": [
@@ -3522,6 +3600,18 @@
       "since": "daily",
       "stars": 71698,
       "gained": 753
+    },
+    {
+      "date": "2026-12-18",
+      "since": "weekly",
+      "stars": 72863,
+      "gained": 2256
+    },
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 72863,
+      "gained": 1265
     }
   ],
   "Zaneris/passenger": [
@@ -3530,6 +3620,12 @@
       "since": "daily",
       "stars": 1991,
       "gained": 523
+    },
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 2229,
+      "gained": 386
     }
   ],
   "jamwithai/production-agentic-rag-course": [
@@ -3546,6 +3642,38 @@
       "since": "daily",
       "stars": 3419,
       "gained": 6
+    }
+  ],
+  "google-gemini/gemini-skills": [
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 6200,
+      "gained": 265
+    }
+  ],
+  "gofiber/fiber": [
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 41047,
+      "gained": 385
+    }
+  ],
+  "commaai/openpilot": [
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 65529,
+      "gained": 218
+    }
+  ],
+  "aquasecurity/trivy": [
+    {
+      "date": "2026-12-18",
+      "since": "daily",
+      "stars": 40911,
+      "gained": 369
     }
   ]
 }

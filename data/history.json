@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-18",
+    "since": "weekly",
+    "top1": "BitterSecurity/Decepticon",
+    "top1Title": "自主红队代理",
+    "top1Stars": 19464
+  },
+  {
+    "date": "2026-12-18",
+    "since": "daily",
+    "top1": "openai/plugins",
+    "top1Title": "OpenAI 插件系统",
+    "top1Stars": 11613
+  },
+  {
     "date": "2026-12-17",
     "since": "weekly",
     "top1": "mksglu/context-mode",
