@@ -1262,6 +1262,12 @@
       "since": "daily",
       "stars": 338431,
       "gained": 589
+    },
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 340553,
+      "gained": 712
     }
   ],
   "mvanhorn/last30days-skill": [
@@ -2318,6 +2324,12 @@
       "since": "daily",
       "stars": 351228,
       "gained": 1347
+    },
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 352314,
+      "gained": 1243
     }
   ],
   "bitcoin/bitcoin": [
@@ -2540,6 +2552,12 @@
       "since": "daily",
       "stars": 19464,
       "gained": 1419
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 20135,
+      "gained": 8898
     }
   ],
   "Infisical/infisical": [
@@ -2928,6 +2946,12 @@
       "since": "weekly",
       "stars": 21923,
       "gained": 5835
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 22481,
+      "gained": 4978
     }
   ],
   "helm/helm": [
@@ -3084,6 +3108,12 @@
       "since": "weekly",
       "stars": 42251,
       "gained": 6461
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 42620,
+      "gained": 6346
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -3172,6 +3202,12 @@
       "since": "weekly",
       "stars": 25678,
       "gained": 4378
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 25908,
+      "gained": 3197
     }
   ],
   "ethanplusai/sellbird": [
@@ -3242,6 +3278,12 @@
       "since": "daily",
       "stars": 5797,
       "gained": 648
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 7827,
+      "gained": 2593
     }
   ],
   "koala73/worldmonitor": [
@@ -3408,6 +3450,12 @@
       "since": "daily",
       "stars": 2161,
       "gained": 108
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 2349,
+      "gained": 293
     }
   ],
   "CopilotKit/OpenBot": [
@@ -3454,6 +3502,12 @@
       "since": "weekly",
       "stars": 19535,
       "gained": 13305
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 20038,
+      "gained": 12361
     }
   ],
   "KeygraphHQ/shannon": [
@@ -3592,6 +3646,18 @@
       "since": "daily",
       "stars": 11613,
       "gained": 1248
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 12110,
+      "gained": 3250
+    },
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 12110,
+      "gained": 1136
     }
   ],
   "shanraisshan/claude-code-best-practice": [
@@ -3612,6 +3678,18 @@
       "since": "daily",
       "stars": 72863,
       "gained": 1265
+    },
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 73777,
+      "gained": 3360
+    },
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 73778,
+      "gained": 1184
     }
   ],
   "Zaneris/passenger": [
@@ -3650,6 +3728,12 @@
       "since": "daily",
       "stars": 6200,
       "gained": 265
+    },
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 6696,
+      "gained": 718
     }
   ],
   "gofiber/fiber": [
@@ -3666,6 +3750,12 @@
       "since": "daily",
       "stars": 65529,
       "gained": 218
+    },
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 65922,
+      "gained": 719
     }
   ],
   "aquasecurity/trivy": [
@@ -3674,6 +3764,46 @@
       "since": "daily",
       "stars": 40911,
       "gained": 369
+    }
+  ],
+  "Ray-lea/Argus": [
+    {
+      "date": "2026-12-19",
+      "since": "weekly",
+      "stars": 26544,
+      "gained": 11510
+    }
+  ],
+  "Leonxlnx/cinetic": [
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 4336,
+      "gained": 677
+    }
+  ],
+  "php/php-src": [
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 42008,
+      "gained": 24
+    }
+  ],
+  "unitycatalog/unitycatalog": [
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 4118,
+      "gained": 68
+    }
+  ],
+  "fastrepl/anarlog": [
+    {
+      "date": "2026-12-19",
+      "since": "daily",
+      "stars": 10705,
+      "gained": 24
     }
   ]
 }

@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "since": "weekly",
+    "top1": "BitterSecurity/Decepticon",
+    "top1Title": "自主红队代理",
+    "top1Stars": 20135
+  },
+  {
+    "date": "2026-12-19",
+    "since": "daily",
+    "top1": "mattpocock/skills",
+    "top1Title": "工程师 AI 技能库",
+    "top1Stars": 352314
+  },
+  {
     "date": "2026-12-18",
     "since": "weekly",
     "top1": "BitterSecurity/Decepticon",

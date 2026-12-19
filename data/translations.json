@@ -488,5 +488,30 @@
     "title": "全方位漏洞扫描器",
     "desc": "扫描容器、K8s、代码仓库等漏洞、配置错误与密钥",
     "useCase": "适合DevOps团队在CI/CD流水线中自动化安全合规检查"
+  },
+  "Ray-lea/Argus": {
+    "title": "现代 Windows 任务管理器",
+    "desc": "基于 Rust 与 GPUI Kit 的现代 Windows 任务管理器。",
+    "useCase": "适合 Windows 开发者或高级用户替代系统任务管理器，查看进程、性能与 GPU 占用。"
+  },
+  "Leonxlnx/cinetic": {
+    "title": "代码驱动动效生成",
+    "desc": "从代码自动生成电影级启动动画与动效",
+    "useCase": "前端动效工程师需快速产出代码驱动的电影级动画"
+  },
+  "php/php-src": {
+    "title": "PHP 解释器源码",
+    "desc": "PHP 语言核心解释器的官方实现",
+    "useCase": "PHP 内核开发者或需定制 PHP 运行时的团队"
+  },
+  "unitycatalog/unitycatalog": {
+    "title": "多模态数据目录",
+    "desc": "开源的多模态数据与AI资产目录",
+    "useCase": "适合需统一管理数据湖、特征存储与模型版本的数据工程团队"
+  },
+  "fastrepl/anarlog": {
+    "title": "本地AI会议笔记",
+    "desc": "本地优先、无Bot的AI会议记事本",
+    "useCase": "适合需隐私保护、离线记录会议内容的产品经理或远程团队"
   }
 }
