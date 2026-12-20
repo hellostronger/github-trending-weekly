@@ -2330,6 +2330,12 @@
       "since": "daily",
       "stars": 352314,
       "gained": 1243
+    },
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 353269,
+      "gained": 1170
     }
   ],
   "bitcoin/bitcoin": [
@@ -2558,6 +2564,12 @@
       "since": "weekly",
       "stars": 20135,
       "gained": 8898
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 20691,
+      "gained": 9188
     }
   ],
   "Infisical/infisical": [
@@ -2952,6 +2964,12 @@
       "since": "weekly",
       "stars": 22481,
       "gained": 4978
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 23060,
+      "gained": 4755
     }
   ],
   "helm/helm": [
@@ -3114,6 +3132,12 @@
       "since": "weekly",
       "stars": 42620,
       "gained": 6346
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 42978,
+      "gained": 5515
     }
   ],
   "PurpleDoubleD/locally-uncensored": [
@@ -3208,6 +3232,12 @@
       "since": "weekly",
       "stars": 25908,
       "gained": 3197
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 26140,
+      "gained": 2531
     }
   ],
   "ethanplusai/sellbird": [
@@ -3256,6 +3286,12 @@
       "since": "daily",
       "stars": 272930,
       "gained": 671
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 274667,
+      "gained": 3944
     }
   ],
   "XiaomingX/ai-money-maker-handbook": [
@@ -3508,6 +3544,12 @@
       "since": "weekly",
       "stars": 20038,
       "gained": 12361
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 20556,
+      "gained": 11441
     }
   ],
   "KeygraphHQ/shannon": [
@@ -3550,6 +3592,12 @@
       "since": "daily",
       "stars": 49415,
       "gained": 109
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 50330,
+      "gained": 1443
     }
   ],
   "heygen-com/hyperframes": [
@@ -3658,6 +3706,12 @@
       "since": "daily",
       "stars": 12110,
       "gained": 1136
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 12320,
+      "gained": 3634
     }
   ],
   "shanraisshan/claude-code-best-practice": [
@@ -3690,6 +3744,12 @@
       "since": "daily",
       "stars": 73778,
       "gained": 1184
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 74155,
+      "gained": 4166
     }
   ],
   "Zaneris/passenger": [
@@ -3756,6 +3816,12 @@
       "since": "daily",
       "stars": 65922,
       "gained": 719
+    },
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 66276,
+      "gained": 382
     }
   ],
   "aquasecurity/trivy": [
@@ -3772,6 +3838,12 @@
       "since": "weekly",
       "stars": 26544,
       "gained": 11510
+    },
+    {
+      "date": "2026-12-20",
+      "since": "weekly",
+      "stars": 28024,
+      "gained": 11610
     }
   ],
   "Leonxlnx/cinetic": [
@@ -3780,6 +3852,12 @@
       "since": "daily",
       "stars": 4336,
       "gained": 677
+    },
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 5670,
+      "gained": 1319
     }
   ],
   "php/php-src": [
@@ -3804,6 +3882,60 @@
       "since": "daily",
       "stars": 10705,
       "gained": 24
+    },
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 11225,
+      "gained": 595
+    }
+  ],
+  "google/GNM": [
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 3276,
+      "gained": 351
+    }
+  ],
+  "sickn33/agentic-awesome-skills": [
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 52309,
+      "gained": 91
+    }
+  ],
+  "HiveForensics-AI/knolo-core": [
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 543,
+      "gained": 21
+    }
+  ],
+  "NVIDIA/physicsnemo": [
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 4197,
+      "gained": 304
+    }
+  ],
+  "antirez/ds4": [
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 24915,
+      "gained": 77
+    }
+  ],
+  "0x4m4/hexstrike-ai": [
+    {
+      "date": "2026-12-20",
+      "since": "daily",
+      "stars": 15886,
+      "gained": 299
     }
   ]
 }
