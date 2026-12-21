@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "since": "weekly",
+    "top1": "BitterSecurity/Decepticon",
+    "top1Title": "自主红队代理",
+    "top1Stars": 21312
+  },
+  {
+    "date": "2026-12-21",
+    "since": "daily",
+    "top1": "google/GNM",
+    "top1Title": "GNM",
+    "top1Stars": 4901
+  },
+  {
     "date": "2026-12-20",
     "since": "weekly",
     "top1": "BitterSecurity/Decepticon",
