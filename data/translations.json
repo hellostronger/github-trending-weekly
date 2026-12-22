@@ -513,5 +513,50 @@
     "title": "本地AI会议笔记",
     "desc": "本地优先、无Bot的AI会议记事本",
     "useCase": "适合需隐私保护、离线记录会议内容的产品经理或远程团队"
+  },
+  "deepseek-ai/3FS": {
+    "title": "3FS 分布式文件系统",
+    "desc": "面向 AI 训练推理的高性能分布式文件系统",
+    "useCase": "适合大规模 AI 模型训练与推理集群的存储基础设施部署"
+  },
+  "sickn33/agentic-awesome-skills": {
+    "title": "AI智能体技能库",
+    "desc": "提供3899+可复用AI Agent技能，支持Claude Code等主流工具",
+    "useCase": "适合需扩展AI编程助手能力、复用技能模块的开发者"
+  },
+  "google/GNM": {
+    "title": "参数化人体模型",
+    "desc": "Google开源参数化人体模型与感知栈生态，含GNM Head",
+    "useCase": "适合研究人体建模、计算机视觉感知的科研与工程团队"
+  },
+  "openhackai/OpenHack": {
+    "title": "开源渗透测试框架",
+    "desc": "提供自动化渗透测试工具链，简化安全评估流程",
+    "useCase": "适合安全团队自动化渗透测试与漏洞挖掘"
+  },
+  "debpalash/VoiceStudio": {
+    "title": "本地化语音克隆工具",
+    "desc": "开源本地语音合成平台，支持克隆、配音、转录",
+    "useCase": "适合内容创作者离线制作多语言有声书与视频配音"
+  },
+  "HKUDS/Vibe-Trading": {
+    "title": "智能交易助手",
+    "desc": "基于LLM的个人自动化交易代理",
+    "useCase": "适合量化交易爱好者自动化执行策略"
+  },
+  "NVIDIA/garak": {
+    "title": "LLM漏洞扫描器",
+    "desc": "专为大语言模型设计的安全漏洞扫描工具",
+    "useCase": "适合AI安全团队评估模型鲁棒性"
+  },
+  "scenario-labs/skills": {
+    "title": "AI多媒体生产平台",
+    "desc": "为AI代理提供生产级图像、视频、音频和3D资产生成",
+    "useCase": "适合需快速生成一致风格多媒体素材的游戏/影视团队"
+  },
+  "affaan-m/ECC": {
+    "title": "AI代理性能优化框架",
+    "desc": "为Claude Code等代理提供技能、记忆、安全及研究优先开发",
+    "useCase": "适合需提升代理编码能力与安全性的AI开发团队"
   }
 }

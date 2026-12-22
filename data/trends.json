@@ -2342,6 +2342,12 @@
       "since": "daily",
       "stars": 353269,
       "gained": 1170
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 354929,
+      "gained": 7815
     }
   ],
   "bitcoin/bitcoin": [
@@ -2582,6 +2588,12 @@
       "since": "weekly",
       "stars": 21312,
       "gained": 9491
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 22133,
+      "gained": 8514
     }
   ],
   "Infisical/infisical": [
@@ -2988,6 +3000,12 @@
       "since": "weekly",
       "stars": 23533,
       "gained": 4510
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 24025,
+      "gained": 4335
     }
   ],
   "helm/helm": [
@@ -3580,6 +3598,12 @@
       "since": "weekly",
       "stars": 22344,
       "gained": 10070
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 24007,
+      "gained": 9060
     }
   ],
   "KeygraphHQ/shannon": [
@@ -3754,6 +3778,12 @@
       "since": "weekly",
       "stars": 12521,
       "gained": 3746
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 12677,
+      "gained": 3891
     }
   ],
   "shanraisshan/claude-code-best-practice": [
@@ -3798,6 +3828,12 @@
       "since": "weekly",
       "stars": 74571,
       "gained": 4495
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 74937,
+      "gained": 4857
     }
   ],
   "Zaneris/passenger": [
@@ -3848,6 +3884,12 @@
       "since": "weekly",
       "stars": 7507,
       "gained": 2090
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 7662,
+      "gained": 2247
     }
   ],
   "gofiber/fiber": [
@@ -3904,6 +3946,12 @@
       "since": "weekly",
       "stars": 29982,
       "gained": 11319
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 31839,
+      "gained": 11237
     }
   ],
   "Leonxlnx/cinetic": [
@@ -3930,6 +3978,18 @@
       "since": "daily",
       "stars": 7555,
       "gained": 1369
+    },
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 9542,
+      "gained": 6203
+    },
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 9542,
+      "gained": 1926
     }
   ],
   "php/php-src": [
@@ -3966,6 +4026,12 @@
       "since": "daily",
       "stars": 12032,
       "gained": 533
+    },
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 12814,
+      "gained": 793
     }
   ],
   "google/GNM": [
@@ -3980,6 +4046,12 @@
       "since": "daily",
       "stars": 4901,
       "gained": 1240
+    },
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 7379,
+      "gained": 1839
     }
   ],
   "sickn33/agentic-awesome-skills": [
@@ -3994,6 +4066,12 @@
       "since": "daily",
       "stars": 53044,
       "gained": 613
+    },
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 53797,
+      "gained": 753
     }
   ],
   "HiveForensics-AI/knolo-core": [
@@ -4062,6 +4140,62 @@
       "since": "daily",
       "stars": 13145,
       "gained": 188
+    }
+  ],
+  "deepseek-ai/3FS": [
+    {
+      "date": "2026-12-22",
+      "since": "weekly",
+      "stars": 11834,
+      "gained": 830
+    }
+  ],
+  "openhackai/OpenHack": [
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 4428,
+      "gained": 1134
+    }
+  ],
+  "debpalash/VoiceStudio": [
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 133679,
+      "gained": 1640
+    }
+  ],
+  "HKUDS/Vibe-Trading": [
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 41972,
+      "gained": 311
+    }
+  ],
+  "NVIDIA/garak": [
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 12145,
+      "gained": 678
+    }
+  ],
+  "scenario-labs/skills": [
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 5881,
+      "gained": 115
+    }
+  ],
+  "affaan-m/ECC": [
+    {
+      "date": "2026-12-22",
+      "since": "daily",
+      "stars": 326487,
+      "gained": 616
     }
   ]
 }
