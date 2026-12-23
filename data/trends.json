@@ -780,6 +780,12 @@
       "since": "weekly",
       "stars": 58127,
       "gained": 1511
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 60140,
+      "gained": 63
     }
   ],
   "Tencent/LoopForge": [
@@ -2594,6 +2600,12 @@
       "since": "weekly",
       "stars": 22133,
       "gained": 8514
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 22806,
+      "gained": 7614
     }
   ],
   "Infisical/infisical": [
@@ -3604,6 +3616,12 @@
       "since": "weekly",
       "stars": 24007,
       "gained": 9060
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 24617,
+      "gained": 7768
     }
   ],
   "KeygraphHQ/shannon": [
@@ -3734,6 +3752,12 @@
       "since": "daily",
       "stars": 3138,
       "gained": 670
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 3798,
+      "gained": 2253
     }
   ],
   "openai/plugins": [
@@ -3784,6 +3808,12 @@
       "since": "weekly",
       "stars": 12677,
       "gained": 3891
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 12850,
+      "gained": 3920
     }
   ],
   "shanraisshan/claude-code-best-practice": [
@@ -3834,6 +3864,12 @@
       "since": "weekly",
       "stars": 74937,
       "gained": 4857
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 75274,
+      "gained": 5211
     }
   ],
   "Zaneris/passenger": [
@@ -3890,6 +3926,12 @@
       "since": "weekly",
       "stars": 7662,
       "gained": 2247
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 7819,
+      "gained": 2379
     }
   ],
   "gofiber/fiber": [
@@ -3952,6 +3994,12 @@
       "since": "weekly",
       "stars": 31839,
       "gained": 11237
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 33489,
+      "gained": 11708
     }
   ],
   "Leonxlnx/cinetic": [
@@ -3990,6 +4038,12 @@
       "since": "daily",
       "stars": 9542,
       "gained": 1926
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 10870,
+      "gained": 8028
     }
   ],
   "php/php-src": [
@@ -4032,6 +4086,12 @@
       "since": "daily",
       "stars": 12814,
       "gained": 793
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 13446,
+      "gained": 2823
     }
   ],
   "google/GNM": [
@@ -4052,6 +4112,12 @@
       "since": "daily",
       "stars": 7379,
       "gained": 1839
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 8553,
+      "gained": 2312
     }
   ],
   "sickn33/agentic-awesome-skills": [
@@ -4072,6 +4138,12 @@
       "since": "daily",
       "stars": 53797,
       "gained": 753
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 54391,
+      "gained": 828
     }
   ],
   "HiveForensics-AI/knolo-core": [
@@ -4132,6 +4204,12 @@
       "since": "daily",
       "stars": 31294,
       "gained": 352
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 32692,
+      "gained": 510
     }
   ],
   "SnailSploit/Claude-Red": [
@@ -4148,6 +4226,18 @@
       "since": "weekly",
       "stars": 11834,
       "gained": 830
+    },
+    {
+      "date": "2026-12-23",
+      "since": "weekly",
+      "stars": 12320,
+      "gained": 1383
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 12320,
+      "gained": 568
     }
   ],
   "openhackai/OpenHack": [
@@ -4156,6 +4246,12 @@
       "since": "daily",
       "stars": 4428,
       "gained": 1134
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 5264,
+      "gained": 1089
     }
   ],
   "debpalash/VoiceStudio": [
@@ -4172,6 +4268,12 @@
       "since": "daily",
       "stars": 41972,
       "gained": 311
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 42700,
+      "gained": 838
     }
   ],
   "NVIDIA/garak": [
@@ -4180,6 +4282,12 @@
       "since": "daily",
       "stars": 12145,
       "gained": 678
+    },
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 12670,
+      "gained": 1025
     }
   ],
   "scenario-labs/skills": [
@@ -4196,6 +4304,22 @@
       "since": "daily",
       "stars": 326487,
       "gained": 616
+    }
+  ],
+  "NVIDIA/NOCA": [
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 9669,
+      "gained": 2518
+    }
+  ],
+  "google/skills": [
+    {
+      "date": "2026-12-23",
+      "since": "daily",
+      "stars": 26889,
+      "gained": 117
     }
   ]
 }

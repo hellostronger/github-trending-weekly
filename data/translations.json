@@ -558,5 +558,20 @@
     "title": "AI代理性能优化框架",
     "desc": "为Claude Code等代理提供技能、记忆、安全及研究优先开发",
     "useCase": "适合需提升代理编码能力与安全性的AI开发团队"
+  },
+  "NVIDIA/NOCA": {
+    "title": "NVIDIA 计算机代理",
+    "desc": "用于桌面、浏览器、终端工作流的代理工具",
+    "useCase": "适合需要在隔离机器上自动化桌面、浏览器、终端操作的开发者/运维团队"
+  },
+  "google/skills": {
+    "title": "Google 智能体技能",
+    "desc": "为 Google 产品提供智能体技能库",
+    "useCase": "适合构建基于 Google 服务的智能体应用的开发者"
+  },
+  "google-research/harness2": {
+    "title": "大模型评测框架",
+    "desc": "Google 开源的大语言模型评测与基准测试框架",
+    "useCase": "适合需标准化评估 LLM 推理编码能力的研究团队"
   }
 }
