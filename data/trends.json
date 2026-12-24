@@ -2606,6 +2606,12 @@
       "since": "weekly",
       "stars": 22806,
       "gained": 7614
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 23310,
+      "gained": 5794
     }
   ],
   "Infisical/infisical": [
@@ -3814,6 +3820,12 @@
       "since": "weekly",
       "stars": 12850,
       "gained": 3920
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 12991,
+      "gained": 3459
     }
   ],
   "shanraisshan/claude-code-best-practice": [
@@ -3870,6 +3882,12 @@
       "since": "weekly",
       "stars": 75274,
       "gained": 5211
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 75530,
+      "gained": 4733
     }
   ],
   "Zaneris/passenger": [
@@ -3932,6 +3950,12 @@
       "since": "weekly",
       "stars": 7819,
       "gained": 2379
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 7950,
+      "gained": 2498
     }
   ],
   "gofiber/fiber": [
@@ -3960,6 +3984,12 @@
       "since": "daily",
       "stars": 66276,
       "gained": 382
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 66689,
+      "gained": 1937
     }
   ],
   "aquasecurity/trivy": [
@@ -4000,6 +4030,12 @@
       "since": "weekly",
       "stars": 33489,
       "gained": 11708
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 35234,
+      "gained": 11651
     }
   ],
   "Leonxlnx/cinetic": [
@@ -4044,6 +4080,12 @@
       "since": "weekly",
       "stars": 10870,
       "gained": 8028
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 11904,
+      "gained": 9219
     }
   ],
   "php/php-src": [
@@ -4092,6 +4134,12 @@
       "since": "weekly",
       "stars": 13446,
       "gained": 2823
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 13872,
+      "gained": 3416
     }
   ],
   "google/GNM": [
@@ -4238,6 +4286,12 @@
       "since": "daily",
       "stars": 12320,
       "gained": 568
+    },
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 12615,
+      "gained": 1847
     }
   ],
   "openhackai/OpenHack": [
@@ -4320,6 +4374,94 @@
       "since": "daily",
       "stars": 26889,
       "gained": 117
+    }
+  ],
+  "kalil0321/reverse-api-engineer": [
+    {
+      "date": "2026-12-24",
+      "since": "weekly",
+      "stars": 9040,
+      "gained": 2748
+    }
+  ],
+  "mlflow/mlflow": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 29857,
+      "gained": 14
+    }
+  ],
+  "pydantic/pydantic": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 30333,
+      "gained": 34
+    }
+  ],
+  "apache/kafka": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 34510,
+      "gained": 17
+    }
+  ],
+  "sveltejs/svelte": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 90295,
+      "gained": 24
+    }
+  ],
+  "golang/go": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 138461,
+      "gained": 45
+    }
+  ],
+  "dmlc/xgboost": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 29217,
+      "gained": 5
+    }
+  ],
+  "vllm-project/vllm": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 99480,
+      "gained": 55
+    }
+  ],
+  "n8n-io/n8n": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 215275,
+      "gained": 139
+    }
+  ],
+  "electron/electron": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 124586,
+      "gained": 17
+    }
+  ],
+  "eslint/eslint": [
+    {
+      "date": "2026-12-24",
+      "since": "daily",
+      "stars": 27802,
+      "gained": 4
     }
   ]
 }
