@@ -786,6 +786,12 @@
       "since": "daily",
       "stars": 60140,
       "gained": 63
+    },
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 61003,
+      "gained": 444
     }
   ],
   "Tencent/LoopForge": [
@@ -2712,6 +2718,12 @@
       "since": "weekly",
       "stars": 185782,
       "gained": 20076
+    },
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 212060,
+      "gained": 3035
     }
   ],
   "jundot/omlx": [
@@ -3826,6 +3838,12 @@
       "since": "weekly",
       "stars": 12991,
       "gained": 3459
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 13107,
+      "gained": 2416
     }
   ],
   "shanraisshan/claude-code-best-practice": [
@@ -3888,6 +3906,12 @@
       "since": "weekly",
       "stars": 75530,
       "gained": 4733
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 75760,
+      "gained": 3798
     }
   ],
   "Zaneris/passenger": [
@@ -3956,6 +3980,12 @@
       "since": "weekly",
       "stars": 7950,
       "gained": 2498
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 8105,
+      "gained": 2406
     }
   ],
   "gofiber/fiber": [
@@ -4036,6 +4066,12 @@
       "since": "weekly",
       "stars": 35234,
       "gained": 11651
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 36599,
+      "gained": 11887
     }
   ],
   "Leonxlnx/cinetic": [
@@ -4086,6 +4122,12 @@
       "since": "weekly",
       "stars": 11904,
       "gained": 9219
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 12533,
+      "gained": 9476
     }
   ],
   "php/php-src": [
@@ -4140,6 +4182,12 @@
       "since": "weekly",
       "stars": 13872,
       "gained": 3416
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 14335,
+      "gained": 3757
     }
   ],
   "google/GNM": [
@@ -4192,6 +4240,12 @@
       "since": "daily",
       "stars": 54391,
       "gained": 828
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 54978,
+      "gained": 3231
     }
   ],
   "HiveForensics-AI/knolo-core": [
@@ -4292,6 +4346,12 @@
       "since": "weekly",
       "stars": 12615,
       "gained": 1847
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 12740,
+      "gained": 2094
     }
   ],
   "openhackai/OpenHack": [
@@ -4328,6 +4388,12 @@
       "since": "daily",
       "stars": 42700,
       "gained": 838
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 43570,
+      "gained": 3183
     }
   ],
   "NVIDIA/garak": [
@@ -4366,6 +4432,12 @@
       "since": "daily",
       "stars": 9669,
       "gained": 2518
+    },
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 12622,
+      "gained": 1669
     }
   ],
   "google/skills": [
@@ -4374,6 +4446,12 @@
       "since": "daily",
       "stars": 26889,
       "gained": 117
+    },
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 27580,
+      "gained": 267
     }
   ],
   "kalil0321/reverse-api-engineer": [
@@ -4382,6 +4460,18 @@
       "since": "weekly",
       "stars": 9040,
       "gained": 2748
+    },
+    {
+      "date": "2026-12-25",
+      "since": "weekly",
+      "stars": 10553,
+      "gained": 3416
+    },
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 10553,
+      "gained": 986
     }
   ],
   "mlflow/mlflow": [
@@ -4462,6 +4552,46 @@
       "since": "daily",
       "stars": 27802,
       "gained": 4
+    }
+  ],
+  "nextlevelbuilder/ui-ux-pro-max-skill": [
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 170728,
+      "gained": 1251
+    }
+  ],
+  "google-gemini/demolab": [
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 9670,
+      "gained": 560
+    }
+  ],
+  "earendil-works/pi": [
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 129566,
+      "gained": 422
+    }
+  ],
+  "f/prompts.chat": [
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 181383,
+      "gained": 127
+    }
+  ],
+  "hacksider/Deep-Live-Cam": [
+    {
+      "date": "2026-12-25",
+      "since": "daily",
+      "stars": 102194,
+      "gained": 450
     }
   ]
 }
