@@ -792,6 +792,12 @@
       "since": "daily",
       "stars": 61003,
       "gained": 444
+    },
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 61393,
+      "gained": 469
     }
   ],
   "Tencent/LoopForge": [
@@ -3912,6 +3918,12 @@
       "since": "weekly",
       "stars": 75760,
       "gained": 3798
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 75968,
+      "gained": 2788
     }
   ],
   "Zaneris/passenger": [
@@ -4072,6 +4084,12 @@
       "since": "weekly",
       "stars": 36599,
       "gained": 11887
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 37759,
+      "gained": 11506
     }
   ],
   "Leonxlnx/cinetic": [
@@ -4128,6 +4146,12 @@
       "since": "weekly",
       "stars": 12533,
       "gained": 9476
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 13198,
+      "gained": 9306
     }
   ],
   "php/php-src": [
@@ -4188,6 +4212,12 @@
       "since": "weekly",
       "stars": 14335,
       "gained": 3757
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 14537,
+      "gained": 4169
     }
   ],
   "google/GNM": [
@@ -4246,6 +4276,12 @@
       "since": "weekly",
       "stars": 54978,
       "gained": 3231
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 55104,
+      "gained": 3351
     }
   ],
   "HiveForensics-AI/knolo-core": [
@@ -4352,6 +4388,12 @@
       "since": "weekly",
       "stars": 12740,
       "gained": 2094
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 12832,
+      "gained": 2137
     }
   ],
   "openhackai/OpenHack": [
@@ -4394,6 +4436,12 @@
       "since": "weekly",
       "stars": 43570,
       "gained": 3183
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 43787,
+      "gained": 3482
     }
   ],
   "NVIDIA/garak": [
@@ -4408,6 +4456,12 @@
       "since": "daily",
       "stars": 12670,
       "gained": 1025
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 13282,
+      "gained": 2675
     }
   ],
   "scenario-labs/skills": [
@@ -4472,6 +4526,18 @@
       "since": "daily",
       "stars": 10553,
       "gained": 986
+    },
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 11919,
+      "gained": 4978
+    },
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 11920,
+      "gained": 1504
     }
   ],
   "mlflow/mlflow": [
@@ -4480,6 +4546,12 @@
       "since": "daily",
       "stars": 29857,
       "gained": 14
+    },
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 30413,
+      "gained": 69
     }
   ],
   "pydantic/pydantic": [
@@ -4560,6 +4632,12 @@
       "since": "daily",
       "stars": 170728,
       "gained": 1251
+    },
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 172096,
+      "gained": 1962
     }
   ],
   "google-gemini/demolab": [
@@ -4568,6 +4646,12 @@
       "since": "daily",
       "stars": 9670,
       "gained": 560
+    },
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 10366,
+      "gained": 870
     }
   ],
   "earendil-works/pi": [
@@ -4592,6 +4676,54 @@
       "since": "daily",
       "stars": 102194,
       "gained": 450
+    }
+  ],
+  "immich-app/immich": [
+    {
+      "date": "2026-12-26",
+      "since": "weekly",
+      "stars": 124166,
+      "gained": 2295
+    }
+  ],
+  "ccch1mneyyy/dsh-Go": [
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 78520,
+      "gained": 2375
+    }
+  ],
+  "Gamer92000/echo-dot-assist": [
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 3861,
+      "gained": 281
+    }
+  ],
+  "ccch1mneyyy/dsh-TUI": [
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 9750,
+      "gained": 83
+    }
+  ],
+  "pydantic/monty": [
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 10323,
+      "gained": 294
+    }
+  ],
+  "armanlife/arman-vpn-client": [
+    {
+      "date": "2026-12-26",
+      "since": "daily",
+      "stars": 2627,
+      "gained": 340
     }
   ]
 }
