@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-27",
+    "since": "weekly",
+    "top1": "google/GNM",
+    "top1Title": "参数化人体模型",
+    "top1Stars": 10297
+  },
+  {
+    "date": "2026-12-27",
+    "since": "daily",
+    "top1": "Thysrael/Horizon",
+    "top1Title": "Horizon",
+    "top1Stars": 20045
+  },
+  {
     "date": "2026-12-26",
     "since": "weekly",
     "top1": "Leonxlnx/cinetic",

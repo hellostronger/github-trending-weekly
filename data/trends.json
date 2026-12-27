@@ -798,6 +798,12 @@
       "since": "daily",
       "stars": 61393,
       "gained": 469
+    },
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 62021,
+      "gained": 433
     }
   ],
   "Tencent/LoopForge": [
@@ -2460,6 +2466,12 @@
       "since": "weekly",
       "stars": 23321,
       "gained": 5302
+    },
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 27036,
+      "gained": 938
     }
   ],
   "andrewyng/openworker": [
@@ -4152,6 +4164,12 @@
       "since": "weekly",
       "stars": 13198,
       "gained": 9306
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 13909,
+      "gained": 8807
     }
   ],
   "php/php-src": [
@@ -4218,6 +4236,12 @@
       "since": "weekly",
       "stars": 14537,
       "gained": 4169
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 14732,
+      "gained": 3827
     }
   ],
   "google/GNM": [
@@ -4244,6 +4268,12 @@
       "since": "daily",
       "stars": 8553,
       "gained": 2312
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 10297,
+      "gained": 7764
     }
   ],
   "sickn33/agentic-awesome-skills": [
@@ -4282,6 +4312,12 @@
       "since": "weekly",
       "stars": 55104,
       "gained": 3351
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 55276,
+      "gained": 3392
     }
   ],
   "HiveForensics-AI/knolo-core": [
@@ -4394,6 +4430,12 @@
       "since": "weekly",
       "stars": 12832,
       "gained": 2137
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 12913,
+      "gained": 2021
     }
   ],
   "openhackai/OpenHack": [
@@ -4442,6 +4484,12 @@
       "since": "weekly",
       "stars": 43787,
       "gained": 3482
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 44061,
+      "gained": 3586
     }
   ],
   "NVIDIA/garak": [
@@ -4462,6 +4510,12 @@
       "since": "weekly",
       "stars": 13282,
       "gained": 2675
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 13407,
+      "gained": 2811
     }
   ],
   "scenario-labs/skills": [
@@ -4538,6 +4592,18 @@
       "since": "daily",
       "stars": 11920,
       "gained": 1504
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 13322,
+      "gained": 6164
+    },
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 13323,
+      "gained": 1380
     }
   ],
   "mlflow/mlflow": [
@@ -4638,6 +4704,12 @@
       "since": "daily",
       "stars": 172096,
       "gained": 1962
+    },
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 173365,
+      "gained": 1299
     }
   ],
   "google-gemini/demolab": [
@@ -4652,6 +4724,12 @@
       "since": "daily",
       "stars": 10366,
       "gained": 870
+    },
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 10925,
+      "gained": 740
     }
   ],
   "earendil-works/pi": [
@@ -4684,6 +4762,12 @@
       "since": "weekly",
       "stars": 124166,
       "gained": 2295
+    },
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 124355,
+      "gained": 2331
     }
   ],
   "ccch1mneyyy/dsh-Go": [
@@ -4724,6 +4808,52 @@
       "since": "daily",
       "stars": 2627,
       "gained": 340
+    }
+  ],
+  "Thysrael/Horizon": [
+    {
+      "date": "2026-12-27",
+      "since": "weekly",
+      "stars": 20044,
+      "gained": 2691
+    },
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 20045,
+      "gained": 1276
+    }
+  ],
+  "0x0funky/agent-sprite-forge": [
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 8293,
+      "gained": 512
+    }
+  ],
+  "google/or-tools": [
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 15525,
+      "gained": 207
+    }
+  ],
+  "anthropics/claude-code-action": [
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 11106,
+      "gained": 253
+    }
+  ],
+  "future-agi/future-agi": [
+    {
+      "date": "2026-12-27",
+      "since": "daily",
+      "stars": 6681,
+      "gained": 906
     }
   ]
 }
