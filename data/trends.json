@@ -4170,6 +4170,12 @@
       "since": "weekly",
       "stars": 13909,
       "gained": 8807
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 14797,
+      "gained": 8024
     }
   ],
   "php/php-src": [
@@ -4242,6 +4248,12 @@
       "since": "weekly",
       "stars": 14732,
       "gained": 3827
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 15014,
+      "gained": 3474
     }
   ],
   "google/GNM": [
@@ -4274,6 +4286,12 @@
       "since": "weekly",
       "stars": 10297,
       "gained": 7764
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 10832,
+      "gained": 6797
     }
   ],
   "sickn33/agentic-awesome-skills": [
@@ -4318,6 +4336,12 @@
       "since": "weekly",
       "stars": 55276,
       "gained": 3392
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 55565,
+      "gained": 2930
     }
   ],
   "HiveForensics-AI/knolo-core": [
@@ -4436,6 +4460,12 @@
       "since": "weekly",
       "stars": 12913,
       "gained": 2021
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 13008,
+      "gained": 2004
     }
   ],
   "openhackai/OpenHack": [
@@ -4450,6 +4480,12 @@
       "since": "daily",
       "stars": 5264,
       "gained": 1089
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 6340,
+      "gained": 3707
     }
   ],
   "debpalash/VoiceStudio": [
@@ -4490,6 +4526,12 @@
       "since": "weekly",
       "stars": 44061,
       "gained": 3586
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 44427,
+      "gained": 3217
     }
   ],
   "NVIDIA/garak": [
@@ -4604,6 +4646,12 @@
       "since": "daily",
       "stars": 13323,
       "gained": 1380
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 14228,
+      "gained": 7331
     }
   ],
   "mlflow/mlflow": [
@@ -4618,6 +4666,12 @@
       "since": "daily",
       "stars": 30413,
       "gained": 69
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 30679,
+      "gained": 1320
     }
   ],
   "pydantic/pydantic": [
@@ -4730,6 +4784,12 @@
       "since": "daily",
       "stars": 10925,
       "gained": 740
+    },
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 11522,
+      "gained": 504
     }
   ],
   "earendil-works/pi": [
@@ -4822,6 +4882,18 @@
       "since": "daily",
       "stars": 20045,
       "gained": 1276
+    },
+    {
+      "date": "2026-12-28",
+      "since": "weekly",
+      "stars": 21878,
+      "gained": 4365
+    },
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 21878,
+      "gained": 1579
     }
   ],
   "0x0funky/agent-sprite-forge": [
@@ -4830,6 +4902,12 @@
       "since": "daily",
       "stars": 8293,
       "gained": 512
+    },
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 9744,
+      "gained": 770
     }
   ],
   "google/or-tools": [
@@ -4838,6 +4916,12 @@
       "since": "daily",
       "stars": 15525,
       "gained": 207
+    },
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 16200,
+      "gained": 649
     }
   ],
   "anthropics/claude-code-action": [
@@ -4854,6 +4938,54 @@
       "since": "daily",
       "stars": 6681,
       "gained": 906
+    }
+  ],
+  "Panniantong/Agent-Reach": [
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 127689,
+      "gained": 1913
+    }
+  ],
+  "sergebulaev/linkedin-skills": [
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 8396,
+      "gained": 675
+    }
+  ],
+  "opendatalab/MinerU": [
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 87660,
+      "gained": 963
+    }
+  ],
+  "openai/whisper": [
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 116563,
+      "gained": 204
+    }
+  ],
+  "HeyPuter/everything": [
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 15535,
+      "gained": 1529
+    }
+  ],
+  "agegr/pi-web": [
+    {
+      "date": "2026-12-28",
+      "since": "daily",
+      "stars": 9677,
+      "gained": 200
     }
   ]
 }
