@@ -2636,6 +2636,12 @@
       "since": "weekly",
       "stars": 23310,
       "gained": 5794
+    },
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 28969,
+      "gained": 1546
     }
   ],
   "Infisical/infisical": [
@@ -4176,6 +4182,12 @@
       "since": "weekly",
       "stars": 14797,
       "gained": 8024
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 15437,
+      "gained": 6968
     }
   ],
   "php/php-src": [
@@ -4254,6 +4266,12 @@
       "since": "weekly",
       "stars": 15014,
       "gained": 3474
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 15238,
+      "gained": 2923
     }
   ],
   "google/GNM": [
@@ -4292,6 +4310,12 @@
       "since": "weekly",
       "stars": 10832,
       "gained": 6797
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 11219,
+      "gained": 5340
     }
   ],
   "sickn33/agentic-awesome-skills": [
@@ -4466,6 +4490,12 @@
       "since": "weekly",
       "stars": 13008,
       "gained": 2004
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 13073,
+      "gained": 1672
     }
   ],
   "openhackai/OpenHack": [
@@ -4486,6 +4516,12 @@
       "since": "weekly",
       "stars": 6340,
       "gained": 3707
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 6560,
+      "gained": 2828
     }
   ],
   "debpalash/VoiceStudio": [
@@ -4532,6 +4568,12 @@
       "since": "weekly",
       "stars": 44427,
       "gained": 3217
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 44724,
+      "gained": 3228
     }
   ],
   "NVIDIA/garak": [
@@ -4652,6 +4694,12 @@
       "since": "weekly",
       "stars": 14228,
       "gained": 7331
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 14961,
+      "gained": 7825
     }
   ],
   "mlflow/mlflow": [
@@ -4672,6 +4720,12 @@
       "since": "weekly",
       "stars": 30679,
       "gained": 1320
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 30821,
+      "gained": 1426
     }
   ],
   "pydantic/pydantic": [
@@ -4814,6 +4868,12 @@
       "since": "daily",
       "stars": 102194,
       "gained": 450
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 103086,
+      "gained": 2978
     }
   ],
   "immich-app/immich": [
@@ -4894,6 +4954,18 @@
       "since": "daily",
       "stars": 21878,
       "gained": 1579
+    },
+    {
+      "date": "2026-12-29",
+      "since": "weekly",
+      "stars": 23115,
+      "gained": 6163
+    },
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 23115,
+      "gained": 1853
     }
   ],
   "0x0funky/agent-sprite-forge": [
@@ -4908,6 +4980,12 @@
       "since": "daily",
       "stars": 9744,
       "gained": 770
+    },
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 11730,
+      "gained": 1492
     }
   ],
   "google/or-tools": [
@@ -4922,6 +5000,12 @@
       "since": "daily",
       "stars": 16200,
       "gained": 649
+    },
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 16771,
+      "gained": 605
     }
   ],
   "anthropics/claude-code-action": [
@@ -4946,6 +5030,12 @@
       "since": "daily",
       "stars": 127689,
       "gained": 1913
+    },
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 129340,
+      "gained": 2232
     }
   ],
   "sergebulaev/linkedin-skills": [
@@ -4962,6 +5052,12 @@
       "since": "daily",
       "stars": 87660,
       "gained": 963
+    },
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 88765,
+      "gained": 1071
     }
   ],
   "openai/whisper": [
@@ -4986,6 +5082,38 @@
       "since": "daily",
       "stars": 9677,
       "gained": 200
+    }
+  ],
+  "thisnick/agent-wechat": [
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 4503,
+      "gained": 841
+    }
+  ],
+  "NVIDIA/warp": [
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 8881,
+      "gained": 680
+    }
+  ],
+  "lusor-ai/lusor": [
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 2929,
+      "gained": 920
+    }
+  ],
+  "yushui2022/Moltskin-Browser": [
+    {
+      "date": "2026-12-29",
+      "since": "daily",
+      "stars": 1934,
+      "gained": 532
     }
   ]
 }

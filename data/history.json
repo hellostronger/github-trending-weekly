@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-29",
+    "since": "weekly",
+    "top1": "Thysrael/Horizon",
+    "top1Title": "Horizon",
+    "top1Stars": 23115
+  },
+  {
+    "date": "2026-12-29",
+    "since": "daily",
+    "top1": "0x0funky/agent-sprite-forge",
+    "top1Title": "agent-sprite-forge",
+    "top1Stars": 11730
+  },
+  {
     "date": "2026-12-28",
     "since": "weekly",
     "top1": "google/GNM",
