@@ -573,5 +573,65 @@
     "title": "大模型评测框架",
     "desc": "Google 开源的大语言模型评测与基准测试框架",
     "useCase": "适合需标准化评估 LLM 推理编码能力的研究团队"
+  },
+  "Thysrael/Horizon": {
+    "title": "AI 个人新闻雷达",
+    "desc": "用 AI 过滤噪音，生成专属新闻摘要",
+    "useCase": "适合需要高效获取行业资讯的开发者或研究员"
+  },
+  "kalil0321/reverse-api-engineer": {
+    "title": "网站逆向生成API客户端",
+    "desc": "自动将网站接口逆向为类型安全的 API 客户端",
+    "useCase": "适合需快速对接无文档网站接口的前端工程师"
+  },
+  "0x0funky/agent-sprite-forge": {
+    "title": "AI 生成 2D 游戏素材",
+    "desc": "用智能体将需求转为 2D 游戏角色、动作、地图及可玩网页游戏。",
+    "useCase": "适合独立游戏开发者快速原型生成 2D 美术资源与可玩关卡。"
+  },
+  "hacksider/Deep-Live-Cam": {
+    "title": "实时单图换脸深度伪造",
+    "desc": "仅需一张图即可实现实时视频换脸与一键生成深度伪造视频。",
+    "useCase": "适合内容创作者制作实时直播换脸或快速生成深度伪造视频素材。"
+  },
+  "nextlevelbuilder/ui-ux-pro-max-skill": {
+    "title": "AI 多平台 UI/UX 设计",
+    "desc": "提供跨平台专业 UI/UX 设计智能的 AI 技能",
+    "useCase": "适合需快速生成多端界面设计方案的设计师与前端团队"
+  },
+  "mlflow/mlflow": {
+    "title": "开源 AI 工程平台",
+    "desc": "面向 Agent、LLM 与 ML 模型的全生命周期管理平台",
+    "useCase": "适合需统一管理实验追踪、模型版本与生产部署的机器学习团队"
+  },
+  "thisnick/agent-wechat": {
+    "title": "开源微信客户端",
+    "desc": "提供桌面、CLI、API 及 AI 代理的微信替代客户端",
+    "useCase": "适合需自建微信自动化、AI 接入微信的开发团队"
+  },
+  "shinyobjectz/raea": {
+    "title": "万物渲染引擎",
+    "desc": "用 TypeScript 驱动 AI 生成视频、3D 与游戏的本地渲染引擎",
+    "useCase": "适合需本地 GPU 渲染 AI 生成视频、3D 与游戏的创意开发者"
+  },
+  "infiniflow/ragflow": {
+    "title": "RAGFlow检索增强",
+    "desc": "基于Agent的RAG引擎，提供上下文基础设施",
+    "useCase": "适合需要构建企业级知识库问答、文档智能检索的团队"
+  },
+  "Panniantong/Agent-Reach": {
+    "title": "AgentReach 搜索",
+    "desc": "让AI代理零成本搜索Twitter、Reddit等全网内容",
+    "useCase": "适合需整合社交媒体、视频平台数据的AI应用开发者"
+  },
+  "pbakaus/impeccable": {
+    "title": "代码代理设计词汇",
+    "desc": "为编码代理提供设计词汇，助力代码审查与质量把控",
+    "useCase": "适合需在CI中自动审查AI生成代码的开发团队"
+  },
+  "HeyPuter/everything": {
+    "title": "全栈开源重构",
+    "desc": "从零重写并开源全球软件基础设施",
+    "useCase": "适合想参与构建通用开源基础设施的社区贡献者"
   }
 }

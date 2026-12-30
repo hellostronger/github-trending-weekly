@@ -2372,6 +2372,12 @@
       "since": "weekly",
       "stars": 354929,
       "gained": 7815
+    },
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 361444,
+      "gained": 1134
     }
   ],
   "bitcoin/bitcoin": [
@@ -2642,6 +2648,12 @@
       "since": "daily",
       "stars": 28969,
       "gained": 1546
+    },
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 31035,
+      "gained": 2508
     }
   ],
   "Infisical/infisical": [
@@ -4188,6 +4200,12 @@
       "since": "weekly",
       "stars": 15437,
       "gained": 6968
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 16016,
+      "gained": 5743
     }
   ],
   "php/php-src": [
@@ -4272,6 +4290,12 @@
       "since": "weekly",
       "stars": 15238,
       "gained": 2923
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 15401,
+      "gained": 2379
     }
   ],
   "google/GNM": [
@@ -4316,6 +4340,12 @@
       "since": "weekly",
       "stars": 11219,
       "gained": 5340
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 11510,
+      "gained": 3589
     }
   ],
   "sickn33/agentic-awesome-skills": [
@@ -4630,6 +4660,12 @@
       "since": "daily",
       "stars": 12622,
       "gained": 1669
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 14710,
+      "gained": 7007
     }
   ],
   "google/skills": [
@@ -4700,6 +4736,12 @@
       "since": "weekly",
       "stars": 14961,
       "gained": 7825
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 15637,
+      "gained": 8120
     }
   ],
   "mlflow/mlflow": [
@@ -4726,6 +4768,12 @@
       "since": "weekly",
       "stars": 30821,
       "gained": 1426
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 30898,
+      "gained": 1505
     }
   ],
   "pydantic/pydantic": [
@@ -4818,6 +4866,12 @@
       "since": "daily",
       "stars": 173365,
       "gained": 1299
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 176121,
+      "gained": 8920
     }
   ],
   "google-gemini/demolab": [
@@ -4874,6 +4928,12 @@
       "since": "weekly",
       "stars": 103086,
       "gained": 2978
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 103383,
+      "gained": 2906
     }
   ],
   "immich-app/immich": [
@@ -4966,6 +5026,18 @@
       "since": "daily",
       "stars": 23115,
       "gained": 1853
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 24242,
+      "gained": 7285
+    },
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 24242,
+      "gained": 1197
     }
   ],
   "0x0funky/agent-sprite-forge": [
@@ -4986,6 +5058,18 @@
       "since": "daily",
       "stars": 11730,
       "gained": 1492
+    },
+    {
+      "date": "2026-12-30",
+      "since": "weekly",
+      "stars": 13961,
+      "gained": 5225
+    },
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 13961,
+      "gained": 2086
     }
   ],
   "google/or-tools": [
@@ -5036,6 +5120,12 @@
       "since": "daily",
       "stars": 129340,
       "gained": 2232
+    },
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 130820,
+      "gained": 1676
     }
   ],
   "sergebulaev/linkedin-skills": [
@@ -5074,6 +5164,12 @@
       "since": "daily",
       "stars": 15535,
       "gained": 1529
+    },
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 18280,
+      "gained": 692
     }
   ],
   "agegr/pi-web": [
@@ -5090,6 +5186,12 @@
       "since": "daily",
       "stars": 4503,
       "gained": 841
+    },
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 5598,
+      "gained": 1877
     }
   ],
   "NVIDIA/warp": [
@@ -5114,6 +5216,30 @@
       "since": "daily",
       "stars": 1934,
       "gained": 532
+    }
+  ],
+  "shinyobjectz/raea": [
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 8458,
+      "gained": 295
+    }
+  ],
+  "infiniflow/ragflow": [
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 96911,
+      "gained": 280
+    }
+  ],
+  "pbakaus/impeccable": [
+    {
+      "date": "2026-12-30",
+      "since": "daily",
+      "stars": 133368,
+      "gained": 561
     }
   ]
 }
