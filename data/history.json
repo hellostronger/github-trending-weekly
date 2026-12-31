@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "since": "weekly",
+    "top1": "Thysrael/Horizon",
+    "top1Title": "AI 个人新闻雷达",
+    "top1Stars": 24751
+  },
+  {
+    "date": "2026-12-31",
+    "since": "daily",
+    "top1": "cursor/plugins",
+    "top1Title": "Cursor插件规范",
+    "top1Stars": 33457
+  },
+  {
     "date": "2026-12-30",
     "since": "weekly",
     "top1": "Thysrael/Horizon",

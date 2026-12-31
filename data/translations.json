@@ -633,5 +633,30 @@
     "title": "全栈开源重构",
     "desc": "从零重写并开源全球软件基础设施",
     "useCase": "适合想参与构建通用开源基础设施的社区贡献者"
+  },
+  "opendatalab/MinerU": {
+    "title": "文档智能解析",
+    "desc": "将PDF/Office文档转为LLM就绪的Markdown/JSON",
+    "useCase": "适合需构建RAG知识库、文档自动化处理的开发者"
+  },
+  "sergebulaev/linkedin-skills": {
+    "title": "LinkedIn内容助手",
+    "desc": "基于Claude Code的领英内容创作与运营自动化工具",
+    "useCase": "适合需高效运营领英账号、批量产出优质内容的职场人"
+  },
+  "anhao/ai-pose-gallery-zh": {
+    "title": "AI角色参考工作台",
+    "desc": "开源AI角色参考工作台与ComfyUI插件，含千套原创三视图、姿势、服装参考图",
+    "useCase": "适合游戏美术、插画师快速查找角色三视图、姿势深度图与服装拆解，接入ComfyUI生成一致性角色"
+  },
+  "OpenBMB/VoxCPM": {
+    "title": "VoxCPM 语音克隆",
+    "desc": "无需分词器的多语言语音合成与克隆模型",
+    "useCase": "适合需本地部署多语言语音合成与克隆的开发团队"
+  },
+  "coreyhaines31/marketingskills": {
+    "title": "AI 营销技能库",
+    "desc": "为 Claude Code 等 AI 代理提供营销技能集合",
+    "useCase": "适合想让 AI 代理自动执行 SEO、文案与增长任务的营销团队"
   }
 }
