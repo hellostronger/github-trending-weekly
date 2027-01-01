@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "since": "weekly",
+    "top1": "Thysrael/Horizon",
+    "top1Title": "AI 个人新闻雷达",
+    "top1Stars": 25075
+  },
+  {
+    "date": "2027-01-01",
+    "since": "daily",
+    "top1": "0x0funky/agent-sprite-forge",
+    "top1Title": "AI 生成 2D 游戏素材",
+    "top1Stars": 16267
+  },
+  {
     "date": "2026-12-31",
     "since": "weekly",
     "top1": "Thysrael/Horizon",

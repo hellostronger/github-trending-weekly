@@ -1670,6 +1670,12 @@
       "since": "daily",
       "stars": 216503,
       "gained": 966
+    },
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 227645,
+      "gained": 1189
     }
   ],
   "mjmirza/app-store-compliance": [
@@ -2390,6 +2396,12 @@
       "since": "daily",
       "stars": 362888,
       "gained": 1689
+    },
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 363923,
+      "gained": 1489
     }
   ],
   "bitcoin/bitcoin": [
@@ -2672,6 +2684,12 @@
       "since": "daily",
       "stars": 32565,
       "gained": 2052
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 33423,
+      "gained": 9499
     }
   ],
   "Infisical/infisical": [
@@ -3708,6 +3726,12 @@
       "since": "daily",
       "stars": 53894,
       "gained": 672
+    },
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 56144,
+      "gained": 207
     }
   ],
   "AlexsJones/llmfit": [
@@ -4772,6 +4796,12 @@
       "since": "weekly",
       "stars": 16445,
       "gained": 7506
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 17626,
+      "gained": 7424
     }
   ],
   "mlflow/mlflow": [
@@ -4908,6 +4938,12 @@
       "since": "weekly",
       "stars": 176938,
       "gained": 8594
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 177565,
+      "gained": 8164
     }
   ],
   "google-gemini/demolab": [
@@ -5086,6 +5122,12 @@
       "since": "weekly",
       "stars": 24751,
       "gained": 8288
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 25075,
+      "gained": 8402
     }
   ],
   "0x0funky/agent-sprite-forge": [
@@ -5130,6 +5172,18 @@
       "since": "daily",
       "stars": 15290,
       "gained": 2326
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 16267,
+      "gained": 8531
+    },
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 16267,
+      "gained": 1260
     }
   ],
   "google/or-tools": [
@@ -5192,6 +5246,12 @@
       "since": "weekly",
       "stars": 131498,
       "gained": 8092
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 131905,
+      "gained": 8475
     }
   ],
   "sergebulaev/linkedin-skills": [
@@ -5206,6 +5266,12 @@
       "since": "weekly",
       "stars": 9671,
       "gained": 2790
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 9840,
+      "gained": 2947
     }
   ],
   "opendatalab/MinerU": [
@@ -5232,6 +5298,18 @@
       "since": "daily",
       "stars": 90099,
       "gained": 403
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 90810,
+      "gained": 4706
+    },
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 90810,
+      "gained": 968
     }
   ],
   "openai/whisper": [
@@ -5314,6 +5392,18 @@
       "since": "daily",
       "stars": 8458,
       "gained": 295
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 9942,
+      "gained": 2488
+    },
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 9942,
+      "gained": 318
     }
   ],
   "infiniflow/ragflow": [
@@ -5350,6 +5440,12 @@
       "since": "weekly",
       "stars": 13520,
       "gained": 2377
+    },
+    {
+      "date": "2027-01-01",
+      "since": "weekly",
+      "stars": 13836,
+      "gained": 2643
     }
   ],
   "OpenBMB/VoxCPM": [
@@ -5366,6 +5462,38 @@
       "since": "daily",
       "stars": 70211,
       "gained": 313
+    }
+  ],
+  "soxoj/maigret": [
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 43180,
+      "gained": 152
+    }
+  ],
+  "hatchet-dev/hatchet": [
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 8866,
+      "gained": 35
+    }
+  ],
+  "bytedance/deer-flow": [
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 88449,
+      "gained": 376
+    }
+  ],
+  "physicsdolphin/nv-uefi-unlocker": [
+    {
+      "date": "2027-01-01",
+      "since": "daily",
+      "stars": 8205,
+      "gained": 1774
     }
   ]
 }
