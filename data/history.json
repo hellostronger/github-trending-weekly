@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-02",
+    "since": "weekly",
+    "top1": "0x0funky/agent-sprite-forge",
+    "top1Title": "AI 生成 2D 游戏素材",
+    "top1Stars": 16872
+  },
+  {
+    "date": "2027-01-02",
+    "since": "daily",
+    "top1": "physicsdolphin/nv-uefi-unlocker",
+    "top1Title": "N卡UEFI解锁",
+    "top1Stars": 10125
+  },
+  {
     "date": "2027-01-01",
     "since": "weekly",
     "top1": "Thysrael/Horizon",

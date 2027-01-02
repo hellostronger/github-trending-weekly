@@ -658,5 +658,35 @@
     "title": "AI 营销技能库",
     "desc": "为 Claude Code 等 AI 代理提供营销技能集合",
     "useCase": "适合想让 AI 代理自动执行 SEO、文案与增长任务的营销团队"
+  },
+  "physicsdolphin/nv-uefi-unlocker": {
+    "title": "N卡UEFI解锁",
+    "desc": "解锁 N 卡 ReBAR、GPC/TPC 等功能的 UEFI 预驱动",
+    "useCase": "适合在 Windows/Linux/Hackintosh 上开启 N 卡 ReBAR 等功能的用户"
+  },
+  "t8y2/motty": {
+    "title": "多协议远程终端",
+    "desc": "集成 SSH、SFTP、端口转发、VNC/RDP 及 AI 助手的原生桌面应用",
+    "useCase": "适合需统一管理 SSH、VNC、RDP 等远程连接并内置 AI 辅助的运维人员"
+  },
+  "OpenBMB/MiniCPM-o": {
+    "title": "MiniCPM-o多模态",
+    "desc": "支持视觉、音频、文本的端到端多模态大模型",
+    "useCase": "适合需要本地部署多模态交互助手的开发团队"
+  },
+  "soxoj/maigret": {
+    "title": "Maigret用户名调查",
+    "desc": "通过用户名在3万网站收集个人档案的开源工具",
+    "useCase": "适合安全研究员进行开源情报收集与账号关联分析"
+  },
+  "google/osv-scanner": {
+    "title": "OSV 漏洞扫描器",
+    "desc": "基于 OSV 数据的 Go 语言漏洞扫描工具",
+    "useCase": "适合需要自动化依赖漏洞检测的开发团队"
+  },
+  "LadybirdBrowser/ladybird": {
+    "title": "Ladybird 浏览器",
+    "desc": "完全独立开发的现代网页浏览器引擎",
+    "useCase": "适合追求隐私与无商业依赖浏览体验的用户"
   }
 }

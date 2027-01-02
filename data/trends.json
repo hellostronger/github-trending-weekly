@@ -1676,6 +1676,12 @@
       "since": "daily",
       "stars": 227645,
       "gained": 1189
+    },
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 228685,
+      "gained": 909
     }
   ],
   "mjmirza/app-store-compliance": [
@@ -2402,6 +2408,12 @@
       "since": "daily",
       "stars": 363923,
       "gained": 1489
+    },
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 365320,
+      "gained": 1051
     }
   ],
   "bitcoin/bitcoin": [
@@ -2690,6 +2702,12 @@
       "since": "weekly",
       "stars": 33423,
       "gained": 9499
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 34578,
+      "gained": 9949
     }
   ],
   "Infisical/infisical": [
@@ -3732,6 +3750,12 @@
       "since": "daily",
       "stars": 56144,
       "gained": 207
+    },
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 56598,
+      "gained": 444
     }
   ],
   "AlexsJones/llmfit": [
@@ -3746,6 +3770,12 @@
       "since": "daily",
       "stars": 40627,
       "gained": 553
+    },
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 42603,
+      "gained": 45
     }
   ],
   "shiyu-coder/Kronos": [
@@ -4802,6 +4832,12 @@
       "since": "weekly",
       "stars": 17626,
       "gained": 7424
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 18633,
+      "gained": 7012
     }
   ],
   "mlflow/mlflow": [
@@ -4944,6 +4980,12 @@
       "since": "weekly",
       "stars": 177565,
       "gained": 8164
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 178184,
+      "gained": 6816
     }
   ],
   "google-gemini/demolab": [
@@ -5128,6 +5170,12 @@
       "since": "weekly",
       "stars": 25075,
       "gained": 8402
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 25366,
+      "gained": 7767
     }
   ],
   "0x0funky/agent-sprite-forge": [
@@ -5184,6 +5232,12 @@
       "since": "daily",
       "stars": 16267,
       "gained": 1260
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 16872,
+      "gained": 9273
     }
   ],
   "google/or-tools": [
@@ -5252,6 +5306,12 @@
       "since": "weekly",
       "stars": 131905,
       "gained": 8475
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 132376,
+      "gained": 8655
     }
   ],
   "sergebulaev/linkedin-skills": [
@@ -5272,6 +5332,12 @@
       "since": "weekly",
       "stars": 9840,
       "gained": 2947
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 10012,
+      "gained": 3072
     }
   ],
   "opendatalab/MinerU": [
@@ -5310,6 +5376,12 @@
       "since": "daily",
       "stars": 90810,
       "gained": 968
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 91120,
+      "gained": 5320
     }
   ],
   "openai/whisper": [
@@ -5404,6 +5476,12 @@
       "since": "daily",
       "stars": 9942,
       "gained": 318
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 10432,
+      "gained": 3557
     }
   ],
   "infiniflow/ragflow": [
@@ -5446,6 +5524,12 @@
       "since": "weekly",
       "stars": 13836,
       "gained": 2643
+    },
+    {
+      "date": "2027-01-02",
+      "since": "weekly",
+      "stars": 14076,
+      "gained": 2851
     }
   ],
   "OpenBMB/VoxCPM": [
@@ -5470,6 +5554,12 @@
       "since": "daily",
       "stars": 43180,
       "gained": 152
+    },
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 43989,
+      "gained": 684
     }
   ],
   "hatchet-dev/hatchet": [
@@ -5494,6 +5584,44 @@
       "since": "daily",
       "stars": 8205,
       "gained": 1774
+    },
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 10125,
+      "gained": 1564
+    }
+  ],
+  "t8y2/motty": [
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 7137,
+      "gained": 124
+    }
+  ],
+  "OpenBMB/MiniCPM-o": [
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 28453,
+      "gained": 362
+    }
+  ],
+  "google/osv-scanner": [
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 12760,
+      "gained": 144
+    }
+  ],
+  "LadybirdBrowser/ladybird": [
+    {
+      "date": "2027-01-02",
+      "since": "daily",
+      "stars": 73730,
+      "gained": 161
     }
   ]
 }
